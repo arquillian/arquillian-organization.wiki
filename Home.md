@@ -1,1 +1,3 @@
-Welcome to the arquillian-organization wiki!
+Welcome to the Arquillian Organization wiki!
+
+Intended for project guidance and future crazy ideas.. 
