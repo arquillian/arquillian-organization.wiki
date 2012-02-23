@@ -37,6 +37,13 @@ demoed CDI tests, dev mode running in jetty
  * especially useful for testing complex API interactions (like HTML5 web-storage)
  * API proposal: https://gist.github.com/1892612
 
+
+# Unsorted thoughts
+
+* removing dependency on HtmlUnit - not real JS implementation
+
+# White-boards
+
 ![white-board](https://lh4.googleusercontent.com/-t_3b_7d0jCQ/T0KpgMGTUPI/AAAAAAAAAP4/Sf4kjWN8hPM/s791/IMAG0043.jpg)
 
 ![micro-deployments](https://lh4.googleusercontent.com/-UjsZkUmRxfQ/T0KpoUhLf9I/AAAAAAAAAQI/d6jPShXUcDo/s791/IMAG0045.jpg)
