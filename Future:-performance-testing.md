@@ -8,7 +8,7 @@ Following parts needs to be implemented:
 
 * distribution
   * JClouds - ssh to machine and run script
-  * binary distribution (no configuration)
+   * binary distribution (no configuration)
 * performance client (generating load)
  * run as client
  * in-container
