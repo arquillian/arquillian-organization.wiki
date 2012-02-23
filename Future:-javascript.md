@@ -10,7 +10,7 @@ Possible integration to IDE:
 * browser is connected to JSTD daemon
 * IDE instructs JSTD to load given suite using JSTD descriptor (YAML-based)
 * JSTD pushes instructions to browser
-* IDE integration:
+* IDE integration ready:
  * IntelliJ IDEA
  * Eclipse
 
