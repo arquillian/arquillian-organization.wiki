@@ -42,6 +42,8 @@ Raw API: https://gist.github.com/1892743
 
 Test suite (request URLs and parameters) needs to be defined first.
 
+Selenium functional tests could be used as input generating performance suite descriptor.
+
 ## In-container tests
 
 In-container tests should be evolutionary:
