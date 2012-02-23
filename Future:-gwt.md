@@ -1,5 +1,3 @@
-# Current state
-
 identified 3 current ways of testing GWT/Erray apps (as described by Christian):
 
 * plain JUnit
