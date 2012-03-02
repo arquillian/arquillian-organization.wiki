@@ -1,5 +1,4 @@
-See article on [Fuzz Testing](http://en.wikipedia.org/wiki/Fuzz_testing) to learn more... 
-[here some more details with reference to tools](http://en.wikipedia.org/wiki/Mutation_testing)
+See article on [Fuzz Testing](http://en.wikipedia.org/wiki/Fuzz_testing) or [Mutation Testing](http://en.wikipedia.org/wiki/Mutation_testing) to learn more... 
 
 Ideas to be formulated here on enabling Arquillian to perform this.
 
