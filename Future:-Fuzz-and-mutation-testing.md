@@ -3,4 +3,4 @@ See article on [Fuzz Testing](http://en.wikipedia.org/wiki/Fuzz_testing) or [Mut
 Ideas to be formulated here on enabling Arquillian to perform this.
 
 * This might be a topic for a research in this area - [PIT Mutation testing](http://pitest.org/) (together with Byteman?)
-* Quick Check is a test data generation library written Haskell. Based on contracts/assumptions about input/output it generates boundary conditions randomly. This might be possible direction for "fuzz testing" - there is a nice [scala version implementation](http://code.google.com/p/scalacheck/) which might be a good starting point.
+* [QuickCheck](http://en.wikipedia.org/wiki/QuickCheck) is a test data generation library written Haskell. Based on contracts/assumptions about input/output it generates boundary conditions randomly. This might be possible direction for "fuzz testing" - there is a nice [scala version implementation](http://code.google.com/p/scalacheck/) which might be a good starting point.
