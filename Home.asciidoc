@@ -2,7 +2,7 @@ Welcome to the Arquillian Organization wiki!
 
 This wiki is intended for project guidance and future crazy ideas. Dream on!
 
-Not all the pages may be listed here. Click the link:wiki/_pages[Pages] tab above for the complete list.
+NOTE: Not all the pages may be listed here. Click the link:wiki/_pages[Pages] tab above for the complete list.
 
 == Guidance
 
