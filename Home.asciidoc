@@ -2,11 +2,11 @@ Welcome to the Arquillian Organization wiki!
 
 This wiki is intended for project guidance and future crazy ideas. Dream on!
 
-== Handbooks
+== Guidance
 
 * link:wiki/Module-Lead-Handbook[Module Lead Handbook]
 
-== Roadmaps
+== Future
 
 * link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
 * link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
