@@ -2,6 +2,8 @@ Welcome to the Arquillian Organization wiki!
 
 This wiki is intended for project guidance and future crazy ideas. Dream on!
 
+include::wiki/_pages
+
 == Guidance
 
 * link:wiki/Module-Lead-Handbook[Module Lead Handbook]
