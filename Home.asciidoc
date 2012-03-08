@@ -6,7 +6,7 @@ NOTE: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] l
 
 == Guidance
 
-* link:wiki/Module-Lead-Handbook[Module Lead Handbook]
+* link:wiki/Module-Lead-Handbook[Module Lead Handbook] (coming soon)
 
 == Future
 
