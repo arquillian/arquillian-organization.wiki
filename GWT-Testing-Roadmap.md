@@ -1,4 +1,4 @@
-identified 3 current ways of testing GWT/Errai apps (as described by Christian):
+We've identified 3 current ways of testing GWT/Errai apps (as described by Christian):
 
 * plain JUnit
 * GWTTestCase
