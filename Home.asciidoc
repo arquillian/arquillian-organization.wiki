@@ -5,3 +5,4 @@ This wiki is intended for project guidance and future crazy ideas. Dream on!
 == Roadmaps
 
 link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
+link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
