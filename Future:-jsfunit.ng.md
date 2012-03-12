@@ -12,6 +12,10 @@ Then the request can proceed the request lifecycle. During the lifecycle, custom
 
 Once the request ends, Assertion object is serialized and added to the response (4) and sent to the client (5).
 
+## Diagram
+
+![Server Round-Trip](http://www.fryc.eu/server-round-trip.png)
+
 ## How to enrich request on the client
 
 Following means of adding Assertion object to the request can be considered:
