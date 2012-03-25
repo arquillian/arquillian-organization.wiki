@@ -16,7 +16,7 @@ Once the request ends, Assertion object is serialized and added to the response 
 
 ![Server Round-Trip](http://www.fryc.eu/server-round-trip.png)
 
-## How to enrich request on the client
+## How to enrich client request
 
 Following means of adding Assertion object to the request can be considered:
 
@@ -47,3 +47,12 @@ Following means of adding Assertion object to the request can be considered:
         9. filter (B) registers Assertion object
         10. filter (B) resumes with filter processing
     * same algorithm works for sending Assertion object back to test once response is generated
+
+All of the protocols above can be implemented in final solution.
+
+But following requirements needs to be considered:
+
+### Requirements for enriching a client request
+
+* handling blocking/unblocking of the client request
+* support for communication protocols and mechanisms (HTTP, XMLHttpRequest, WebSockets)
