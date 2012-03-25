@@ -20,7 +20,30 @@ Once the request ends, Assertion object is serialized and added to the response 
 
 Following means of adding Assertion object to the request can be considered:
 
-1. The client can send requests through proxy, which is controlled by test, each request is hold by proxy before it is enriched and can be sent to server
-2. The client's communication API (AJAX, WebSockets) is intercepted and the Assertion object is added directly to the request before it is sent to server
-3. Each request is paused on the filter, and filter needs to be contacted by the test before it can proceed with its lifecycle
-
+1. The client can send requests through **HTTP proxy**, which is controlled by test, each request is hold by proxy before it is enriched and can be sent to server
+    * client-technology agnostic
+    * easy to implement
+    * works nice with HTTP and XHR requests
+    * doesn't work with WebSockets, since they can't be [intercepted by HTTP proxy](http://stackoverflow.com/questions/2201317/why-dont-current-websocket-client-implementations-support-proxies)
+2. The **client's communication API** (AJAX, WebSockets, form submission) is **intercepted** and the Assertion object is added directly to the request before it is sent to server
+    * works only in situations where client-code can be intercepted (e.g. Selenium, Sahi?)
+    * algorithm for [intercepting AJAX submission](https://github.com/arquillian/arquillian-graphene/blob/master/impl/src/main/javascript/page-extensions/XMLHttpRequest-proxy.js) (should work similarly for WS)
+    * algorithm for intercepting form submission:
+        1. [block form submission](http://geekswithblogs.net/renso/archive/2009/09/09/intercept-a-form-submit-with-jquery-and-prevent-or-allow.aspx)
+        2. detect which form has been submitted
+        3. add hidden input with serialized Assertion
+        4. submit form
+        5. remove hidden input
+3. Each *request is paused on the filter*, and filter needs to be contacted by the test before it can proceed with its lifecycle
+    * algorithm (3.1)
+        1. additional servlet (A) and filter (B) added to tested deployment (serves for reversed server-client communication using comet / long-polling)
+        2. test opens long-polling connection (C) to servlet (A)
+        3. once any request (D) reaches filter (B), it is blocked
+        4. servlet (A) is contacted to resume long-polling request (C)
+        5. test receives response from long-polling request (C)
+        6. test sends new long-polling request with Assertion object (or None object - "No Assertion")
+        7. servlet (A) receives Assertion object
+        8. servlet (A) hands off Assertion object to filter (B)
+        9. filter (B) registers Assertion object
+        10. filter (B) resumes with filter processing
+    * same algorithm works for sending Assertion object back to test once response is generated
