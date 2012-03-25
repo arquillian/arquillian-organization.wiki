@@ -34,7 +34,7 @@ Following means of adding Assertion object to the request can be considered:
         3. add hidden input with serialized Assertion
         4. submit form
         5. remove hidden input
-3. Each *request is paused on the filter*, and filter needs to be contacted by the test before it can proceed with its lifecycle
+3. Each **request is paused on the filter**, and filter needs to be contacted by the test before it can proceed with its lifecycle
     * algorithm (3.1)
         1. additional servlet (A) and filter (B) added to tested deployment (serves for reversed server-client communication using comet / long-polling)
         2. test opens long-polling connection (C) to servlet (A)
