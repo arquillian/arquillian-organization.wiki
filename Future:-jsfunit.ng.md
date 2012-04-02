@@ -56,3 +56,11 @@ But following requirements needs to be considered:
 
 * handling blocking/unblocking of the client request
 * support for communication protocols and mechanisms (HTTP, XMLHttpRequest, WebSockets)
+
+### Brain-storming WebSocket integration
+
+* how to filter WS communication?
+    * [Java API for WebSocket](http://jcp.org/en/jsr/detail?id=356) is baking
+    * implementation-specific (Atmosphere) - SPI for defining own interceptors should help here
+* look for WS proxy implementation which would add payload?
+* how to add payload to arbitrary WS data?
