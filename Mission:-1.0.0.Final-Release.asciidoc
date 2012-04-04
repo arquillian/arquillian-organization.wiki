@@ -23,9 +23,14 @@ This page is the mission plan for the 1.0.0.Final release.
 * Review/edit "What is Arquillian?" blurb used in release announcement
 * Review/edit website content (big picture)
 
-== Technical
+=== Technical
 
 * Prepare code to be in release state by Friday
 * Review guides for accuracy, update artifact versions to 1.0.0.Final
 * Review and cleanup documentation in confluence
 * Write any missing guides
+
+=== After party
+
+* When?
+* Where? (Google Hangout, BigBlueButton Demo and/or IRC)
