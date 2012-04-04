@@ -20,7 +20,8 @@ This page is the mission plan for the 1.0.0.Final release.
 ** Community evangelists
 * Write press blurb about the release (short and succinct)
 * Compose a standard tweet
-* Review "What is Arquillian?" blurb used in release announcement
+* Review/edit "What is Arquillian?" blurb used in release announcement
+* Review/edit website content (big picture)
 
 == Technical
 
