@@ -13,16 +13,17 @@ This page is the mission plan for the 1.0.0.Final release.
 
 * Version badge and slide design for home page carousel
 * Contact media channels
-  * JAX / S&S Media ✓
-  * DZone ✓
-  * InfoQ
-  * JavaWorld ✓
-  * Community evangelists
+** JAX / S&S Media ✓
+** DZone ✓
+** InfoQ
+** JavaWorld ✓
+** Community evangelists
 * Write press blurb about the release (short and succinct)
 * Review "What is Arquillian?" blurb used in release announcement
 
 == Technical
 
+* Prepare code to be released by Friday
 * Review guides for accuracy, update artifact versions to 1.0.0.Final
 * Review and cleanup documentation in confluence
 * Write any missing guides
