@@ -19,6 +19,7 @@ This page is the mission plan for the 1.0.0.Final release.
 ** JavaWorld ✓
 ** Community evangelists
 * Write press blurb about the release (short and succinct)
+* Compose a standard tweet
 * Review "What is Arquillian?" blurb used in release announcement
 
 == Technical
