@@ -34,3 +34,4 @@ This page is the mission plan for the 1.0.0.Final release.
 
 * When?
 * Where? (Google Hangout, BigBlueButton Demo and/or IRC)
+* Music channel?
