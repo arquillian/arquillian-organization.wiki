@@ -17,7 +17,7 @@ This page is the mission plan for the 1.0.0.Final release.
 ** DZone ✓
 ** InfoQ
 ** JavaWorld ✓
-** Community evangelists
+** Community evangelists ✓
 * Write press blurb about the release (short and succinct)
 * Compose a standard tweet
 * Review/edit "What is Arquillian?" blurb used in release announcement
@@ -29,6 +29,7 @@ This page is the mission plan for the 1.0.0.Final release.
 * Review guides for accuracy, update artifact versions to 1.0.0.Final
 * Review and cleanup documentation in confluence
 * Write any missing guides
+* Add link to arquillian.org from jboss.org/arquillian
 
 === After party
 
