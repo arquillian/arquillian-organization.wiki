@@ -12,9 +12,13 @@ Then the request can proceed the request lifecycle. During the lifecycle, custom
 
 Once the request ends, Assertion object is serialized and added to the response (4) and sent to the client (5).
 
-## Diagram
+## Diagram: Client-to-Server Round-Trip
 
-![Server Round-Trip](http://www.fryc.eu/server-round-trip.png)
+![Round-Trip](https://github.com/lfryc/jsfunitng/raw/master/wiki/server-round-trip.png)
+
+## Diagram: Enrichment, Internals, Events
+
+![Internals](https://github.com/lfryc/jsfunitng/raw/master/wiki/enrichment.png)
 
 ## How to enrich client request
 
