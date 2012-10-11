@@ -34,7 +34,7 @@ Research shows that there are three keys to making the hackathon a successful ev
 . Shoot for a _minimum viable pull request_, then iterate
 ** An agile approach (1 to 2 hour sprints) works well because it keeps teams focused on a goal and in sync
 . _Be specific_.
-** Have a list of achievable goals from which people can select or from which to build their own ideas. Shoot for accomplishing prototypes.
+** Have a list of achievable goals from which participants can select or drawn on for ideas. Shoot for accomplishing prototypes.
 . Prepare a working environment or prerequisite materials in advance.
 ** This includes a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
 
