@@ -13,7 +13,7 @@ About Hackergarten:: http://hackergarten.net
 Organizer:: http://jroller.com/aalmiray[Andres Almiray]
 Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
 
-== What we need from the event team
+== What the event team could help provide
 
 * Local file server (router & harddrive(s))
 * Extra ethernet cords for tethering computers together (faster file transfer)
