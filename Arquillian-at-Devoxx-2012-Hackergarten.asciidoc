@@ -6,7 +6,7 @@ link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
 
 Date:: Tues, Nov 13, 9:30 - 18:30 CET
 Price:: Free (you don't need a pass to Devoxx to attend this event)
-Location:: http://www.devoxx.com/download/attachments/6391721/Devoxx2012-Floor-Plan.jpg[Area 1 and 2] (enclosed rooms at the far end of the expo floor on lower level)
+Venue:: http://www.devoxx.com/download/attachments/6391721/Devoxx2012-Floor-Plan.jpg[Area 1 and 2] (enclosed rooms at the far end of the expo floor on lower level of http://www.devoxx.com/display/DV12/Venue[Metropolis])
 Announcement:: http://www.devoxx.com/display/DV12/2012/09/25/More+Space+and+Content
 Session page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
 About Hackergarten:: http://hackergarten.net
