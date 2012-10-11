@@ -36,7 +36,7 @@ Research shows that there are three keys to making the hackathon a successful ev
 . _Be specific_.
 ** Have a list of achievable goals from which participants can select or drawn on for ideas. Shoot for accomplishing prototypes.
 . Prepare a working environment or prerequisite materials in advance.
-** This includes a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
+** May be a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
 
 At the end of the day, each group working on a hack will briefly present the results (think lightning talk). The focus of that short presentation should be on the idea, not necessarily the exact state of the code. In other words, the point of the hackfest is to catalyze ideas and get people participating, not necessarily to deliver a release (but certainly we won't discourage it).
 
