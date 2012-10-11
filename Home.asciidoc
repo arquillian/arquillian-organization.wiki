@@ -6,11 +6,11 @@ NOTE: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] l
 
 == Contributing to Arquillian
 
-* link:Arquillian-Hackerspace[Arquillian Hackerspace]
+* link:wiki/Arquillian-Hackerspace[Arquillian Hackerspace]
 * Module Lead Handbook (coming soon)
 
 == Future
 
-* link:JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
-* link:GWT-Testing-Roadmap[GWT Testing Roadmap]
-* link:JSFUnit.NG[JSFUnit.NG]
+* link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
+* link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
+* link:wiki/JSFUnit.NG[JSFUnit.NG]
