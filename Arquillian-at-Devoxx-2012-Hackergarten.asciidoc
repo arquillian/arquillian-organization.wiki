@@ -3,7 +3,7 @@ Arquillian is participating in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2
 == Event details
 
 Date:: Tues, Nov 13, 9:30 - 18:30 CET
-Price:: Free
+Price:: Free (you don't need a pass to Devoxx to attend this event)
 Location:: http://www.devoxx.com/download/attachments/6391721/Devoxx2012-Floor-Plan.jpg[Area 1 and 2] (enclosed rooms at the far end of the expo floor on lower level)
 Announcement:: http://www.devoxx.com/display/DV12/2012/09/25/More+Space+and+Content
 Session page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
