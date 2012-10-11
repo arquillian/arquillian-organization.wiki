@@ -1,5 +1,7 @@
 Arquillian is participating (alongside other projects) in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten] organized by http://jroller.com/aalmiray[Andres Almiray].
 
+link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
+
 == Event details
 
 Date:: Tues, Nov 13, 9:30 - 18:30 CET
