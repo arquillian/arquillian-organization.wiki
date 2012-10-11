@@ -1,4 +1,4 @@
-Arquillian is participating in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten].
+Arquillian is participating in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten] organized by http://jroller.com/aalmiray[Andres Almiray].
 
 == Event details
 
