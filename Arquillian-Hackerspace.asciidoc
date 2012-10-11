@@ -4,7 +4,7 @@ This is the companion wiki for Arquillian Hackathon events (also called Hackfest
 
 Here are the official pages for each event. Feel free to add a page if you are organizing an hackathon.
 
-* link:Arquillian-at-Devoxx-2012-Hackergarten[Arquillian @ Devoxx 212 Hackergarten]
+* link:Arquillian-at-Devoxx-2012-Hackergarten[Arquillian at Devoxx 212 Hackergarten]
 
 == Ideas
 
