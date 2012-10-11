@@ -1,4 +1,4 @@
-This is the companion wiki for Arquillian Hackathon events (also called Hackfest or Hackergarten). The pages in this section provide information about the events, a catalog of ideas to explore and notes from past events.
+This is the companion wiki for Arquillian Hackathon events (also called Hackfest or Hackergarten). The pages in this section provide information about the events, a catalog of ideas to explore and notes and summaries from past events.
 
 == Events
 
