@@ -32,11 +32,11 @@ The first step to running a successful event is to identify who will serve as th
 Research shows that there are three keys to making the hackathon a successful event:
 
 . Shoot for a _minimum viable pull request_, then iterate
-  * An agile approach (1 to 2 hour sprints) works well because it keeps teams focused on a goal and in sync
+** An agile approach (1 to 2 hour sprints) works well because it keeps teams focused on a goal and in sync
 . _Be specific_.
-  * Have a list of achievable goals from which people can select or from which to build their own ideas. Shoot for accomplishing prototypes.
+** Have a list of achievable goals from which people can select or from which to build their own ideas. Shoot for accomplishing prototypes.
 . Prepare a working environment or prerequisite materials in advance.
-  * This includes a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
+** This includes a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
 
 At the end of the day, each group working on a hack will briefly present the results (think lightning talk). The focus of that short presentation should be on the idea, not necessarily the exact state of the code. In other words, the point of the hackfest is to catalyze ideas and get people participating, not necessarily to deliver a release (but certainly we won't discourage it).
 
@@ -50,18 +50,18 @@ Try to answer these questions:
 == Prerequisites and preparations
 
 * Take it seriously
-  * People will take the event as seriously as the mentors and organizers. Don't expect a working solution at the end, but expect steady progress or continual learning.
-  * Make it clear that participants should be committed (stay for at least a half day). The bar is for celebrating accomplishments, not skipping the event
+** People will take the event as seriously as the mentors and organizers. Don't expect a working solution at the end, but expect steady progress or continual learning.
+** Make it clear that participants should be committed (stay for at least a half day). The bar is for celebrating accomplishments, not skipping the event
 * Ensure good internet connectivity (+ redundancy)
-  * Wired connections preferrable; tethered computers can reshare connection over wifi
-  * Know how to tether two computers together to transfer files (fastest way)
-  * Have a local file server (router + big harddrive)
+** Wired connections preferrable; tethered computers can reshare connection over wifi
+** Know how to tether two computers together to transfer files (fastest way)
+** Have a local file server (router + big harddrive)
 * Bring necessary developer tools and have them ready to go, either on disks or as virtual machine images
-  * Example: cloned maven repository
+** Example: cloned maven repository
 * Make tools, and even hack ideas, available in advance
 * Apply agile development in the time that you have; helps to keep the train on the rails
 * Wrap-up. Don't forget to conclude or else information runs off without being captured
 * Create a wiki / web page dedicated for the hackfest that has:
-  * Event info (for organic searches)
-  * Hack idea list (perhaps pulled from the issue tracker and augmented with supplemental ideas)
-  * How to setup environment for hacking on the project or extensions (might just be links to resources already available, but that's fine, it's still important)
+** Event info (for organic searches)
+** Hack idea list (perhaps pulled from the issue tracker and augmented with supplemental ideas)
+** How to setup environment for hacking on the project or extensions (might just be links to resources already available, but that's fine, it's still important)
