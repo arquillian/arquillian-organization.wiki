@@ -25,9 +25,9 @@ These pages provide materials to prepare for the hackathon.
 
 The first step to running a successful event is to identify who will serve as the point person at the event for a project (i.e., the mentor(s)). Then, you want to decide "what are we hacking?" There are generally three possibilities:
 
-* Work on the core (more rare, but not unlikely)
 * Work on extensions or integrations (most popular w/ plugin-based tools, like Arquillian)
 * Write an app, akin to a business incubator (more popular w/ full stacks and business tools)
+* Work on the project core (not unlikely, but certainly more rare)
 
 Research shows that there are three keys to making the hackathon a successful event:
 
