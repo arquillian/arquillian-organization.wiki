@@ -13,6 +13,15 @@ About Hackergarten:: http://hackergarten.net
 Organizer:: http://jroller.com/aalmiray[Andres Almiray]
 Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
 
+== What we need from the event team
+
+* Local file server (router & harddrive(s))
+* Extra ethernet cords for tethering computers together (faster file transfer)
+* Promotion for event (there's a lot going on a Devoxx, so we need to make the benefit clear)
+* On-site technical assistant (can track down resolution of problems that might occur, such as an internet outage, missing cords, etc)
+* Information card with details of the event and how it will be run
+* Table cards that identify the idea a group is working on, for people joining late
+
 == Purpose
 
 The main idea of Hackergarten (German for "hacker garden" or hackfest) is to give attendees the opportunity to sit shoulder-to-shoulder with project team members and peers to work on a coding idea (i.e., hack). That idea may be one of their choosing or selected from a list of prepared ideas.
