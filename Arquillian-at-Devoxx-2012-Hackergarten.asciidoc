@@ -29,4 +29,8 @@ A hack, or idea, may be a new feature for the core of the project, an extension 
 
 Working on a business idea may fit best for projects like Drools Planner. For other projects, like Arquillian and Forge, working on an extension is likely the most attractive hack. For Ceylon, giving people a chance to migrate some code previously written in Java might work best, giving them a feel for the language constructs. We recommend choosing the style that you think fits best with your project.
 
-See the list of hack ideas for Arquillian.
+See the list of hack ideas for Arquillian (TODO)
+
+= Keeping it going
+
+We'd like to keep the hacking going all week. We are thinking about agreeing on an area at one of the tables upstairs where people can drop by anytime with ideas, questions or to continue working on their hack.
