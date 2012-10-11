@@ -56,6 +56,8 @@ Try to answer these questions:
 ** Wired connections preferrable; tethered computers can reshare connection over wifi
 ** Know how to tether two computers together to transfer files (fastest way)
 ** Have a local file server (router + big harddrive)
+* Bring a friend finder (i.e., power strip)
+** Even if the room has power strips, they get filled up. An extra one can come in handy. 
 * Bring necessary developer tools and have them ready to go, either on disks or as virtual machine images
 ** Example: cloned maven repository
 * Make tools, and even hack ideas, available in advance
