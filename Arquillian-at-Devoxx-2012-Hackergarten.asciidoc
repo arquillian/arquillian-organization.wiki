@@ -1,0 +1,30 @@
+Arquillian is participating in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten].
+
+== Event details
+
+Date:: Tues, Nov 13, 9:30 - 18:30 CET
+Price:: Free
+Location:: http://www.devoxx.com/download/attachments/6391721/Devoxx2012-Floor-Plan.jpg[Area 1 and 2] (enclosed rooms at the far end of the expo floor on lower level)
+Announcement:: http://www.devoxx.com/display/DV12/2012/09/25/More+Space+and+Content
+Session page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
+About Hackergarten:: http://hackergarten.net
+Organizer:: http://jroller.com/aalmiray[Andres Almiray]
+Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
+
+== Purpose
+
+The main idea of Hackergarten (German for "hacker garden" or hackfest) is to give attendees the opportunity to sit shoulder-to-shoulder with project team members to work on an idea. That idea may be one of their choosing or something that is prepared (if no ideas come to mind).
+
+In general, the focus of the event should be on piquing the participants' interest in a technology and, if things go well, helping them feel that they contributed in some way or formed a connection to the project.
+
+== How does it work?
+
+For the sake of efficiency and peer learning, participants will partner into small groups to work on one of the ideas. The groups will be spread across the two rooms. Mentors can float between the groups to answer questions or help code. At the end of the day, each group will give a brief overview of the idea, what they learned and where to take the idea from there (if they wish to pursue it).
+
+== What's a hack?
+
+A hack, or idea, may be a new feature for the core of the project, an extension or a new integration. To introduce a business incubator spirit to the event, the idea could be an new application that makes use of the technology.
+
+Working on a business idea may fit best for projects like Drools Planner. For other projects, like Arquillian and Forge, working on an extension is likely the most attractive hack. For Ceylon, giving people a chance to migrate some code previously written in Java might work best, giving them a feel for the language constructs. We recommend choosing the style that you think fits best with your project.
+
+See the list of hack ideas for Arquillian.
