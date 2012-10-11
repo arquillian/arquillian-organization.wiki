@@ -17,7 +17,7 @@ The main idea of Hackergarten (German for "hacker garden" or hackfest) is to giv
 
 In general, the focus of the event should be on piquing the participants' interest in a technology and, if things go well, helping them feel that they contributed in some way or formed a connection to the project.
 
-== How does it work?
+== How does it work? *DRAFT*
 
 For the sake of efficiency and peer learning, participants will partner into small groups to work on one of the ideas. The groups will be spread across the two rooms. Mentors can float between the groups to answer questions or help code. At the end of the day, each group will give a brief overview of the idea, what they learned and where to take the idea from there (if they wish to pursue it).
 
