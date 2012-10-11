@@ -1,15 +1,16 @@
-Welcome to the Arquillian Organization wiki!
+Welcome to the Arquillian Project wiki!
 
 This wiki is intended for project guidance and future crazy ideas. Dream on!
 
 NOTE: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] link above for a complete list.
 
-== Guidance
+== Contributing to Arquillian
 
-* link:wiki/Module-Lead-Handbook[Module Lead Handbook] (coming soon)
+* link:Arquillian-Hackerspace[Arquillian Hackerspace]
+* Module Lead Handbook (coming soon)
 
 == Future
 
-* link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
-* link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
-* link:wiki/JSFUnit.NG[JSFUnit.NG]
+* link:JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
+* link:GWT-Testing-Roadmap[GWT Testing Roadmap]
+* link:JSFUnit.NG[JSFUnit.NG]
