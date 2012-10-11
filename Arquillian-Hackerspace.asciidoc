@@ -17,6 +17,51 @@ To avoid duplicating ideas over many pages, the ideas are captured in two pages.
 
 These pages provide materials to prepare for the hackathon.
 
-* [Arquillian Getting Started Guide](http://arquillian.org/guides/getting_started)
+* http://arquillian.org/guides/getting_started[Arquillian Getting Started Guide]
 * Hackathon Virtual Machine
 * Fedora Java Spin
+
+== Running a successful event
+
+The first step to running a successful event is to identify who will serve as the point person at the event for a project (i.e., the mentor(s)). Then, you want to decide "what are we hacking?" There are generally three possibilities:
+
+* Work on the core (more rare, but not unlikely)
+* Work on extensions or integrations (most popular w/ plugin-based tools, like Arquillian)
+* Write an app, akin to a business incubator (more popular w/ full stacks and business tools)
+
+Research shows that there are three keys to making the hackathon a successful event:
+
+. Shoot for a _minimum viable pull request_, then iterate
+  * An agile approach (1 to 2 hour sprints) works well because it keeps teams focused on a goal and in sync
+. _Be specific_.
+  * Have a list of achievable goals from which people can select or from which to build their own ideas. Shoot for accomplishing prototypes.
+. Prepare a working environment or prerequisite materials in advance.
+  * This includes a local file server with all the necessary tools (for multiple operating systems), physical media and/or a virtual machine image.
+
+At the end of the day, each group working on a hack will briefly present the results (think lightning talk). The focus of that short presentation should be on the idea, not necessarily the exact state of the code. In other words, the point of the hackfest is to catalyze ideas and get people participating, not necessarily to deliver a release (but certainly we won't discourage it).
+
+Try to answer these questions:
+
+  * What was the idea?
+  * What is the value of the idea if it is complete?
+  * What were you able to accomplish? (share your success!)
+  * What are the next steps, what things did you skip over? (a summary of the issues filed)
+
+== Prerequisites and preparations
+
+* Take it seriously
+  * People will take the event as seriously as the mentors and organizers. Don't expect a working solution at the end, but expect steady progress or continual learning.
+  * Make it clear that participants should be committed (stay for at least a half day). The bar is for celebrating accomplishments, not skipping the event
+* Ensure good internet connectivity (+ redundancy)
+  * Wired connections preferrable; tethered computers can reshare connection over wifi
+  * Know how to tether two computers together to transfer files (fastest way)
+  * Have a local file server (router + big harddrive)
+* Bring necessary developer tools and have them ready to go, either on disks or as virtual machine images
+  * Example: cloned maven repository
+* Make tools, and even hack ideas, available in advance
+* Apply agile development in the time that you have; helps to keep the train on the rails
+* Wrap-up. Don't forget to conclude or else information runs off without being captured
+* Create a wiki / web page dedicated for the hackfest that has:
+  * Event info (for organic searches)
+  * Hack idea list (perhaps pulled from the issue tracker and augmented with supplemental ideas)
+  * How to setup environment for hacking on the project or extensions (might just be links to resources already available, but that's fine, it's still important)
