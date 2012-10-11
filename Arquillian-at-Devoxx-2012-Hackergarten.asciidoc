@@ -31,6 +31,6 @@ Working on a business idea may fit best for projects like Drools Planner. For ot
 
 See the list of hack ideas for Arquillian (TODO)
 
-= Keeping it going
+== Keeping it going
 
 We'd like to keep the hacking going all week. We are thinking about agreeing on an area at one of the tables upstairs where people can drop by anytime with ideas, questions or to continue working on their hack.
