@@ -1,0 +1,4 @@
+This page is a list of hack ideas for Arquillian that might be good candidates to pursue during a hackfest.
+
+* Arquillian Guice integration (use Arquillian Spring as a reference)
+* ...
