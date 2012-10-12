@@ -16,6 +16,7 @@ Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://githu
 == What the event team could help provide
 
 * Local file server (router & harddrive(s))
+* Harddrive with full copy of Maven repositories (both Central & JBoss)
 * Extra ethernet cords for tethering computers together (faster file transfer)
 * Promotion for event (there's a lot going on a Devoxx, so we need to make the benefit clear; since this is a free event, it may be best to reach out to people *not* attending Devoxx)
 * On-site technical assistant (can track down resolution of problems that might occur, such as an internet outage, missing cords, etc)
