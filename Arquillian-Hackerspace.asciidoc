@@ -10,8 +10,8 @@ Here are the official pages for each event. Feel free to add a page if you are o
 
 To avoid duplicating ideas over many pages, the ideas are captured in two pages. One page is for ideas to explore. The other page is an archive of ideas that have been finished, with links to the completed work.
 
-* Hack Ideas
-* Hack Idea Archive
+* link:Hack-Ideas[Hack Ideas]
+* Hack Ideas Archive
 
 == Materials
 
