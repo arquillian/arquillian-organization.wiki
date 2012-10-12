@@ -1,8 +1,8 @@
 This page is a list of hack ideas for Arquillian that might be good candidates to pursue during a hackfest.
 
-link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
-
 * Arquillian Guice integration (use Arquillian Spring as a reference)
 * ...
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker.
+
+link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
