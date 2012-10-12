@@ -22,6 +22,7 @@ Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://githu
 * On-site technical assistant (can track down resolution of problems that might occur, such as an internet outage, missing cords, etc)
 * Information card with details of the event and how it will be run
 * Table cards that identify the idea a group is working on, for people joining late
+* Swag and minicards
 
 == Purpose
 
