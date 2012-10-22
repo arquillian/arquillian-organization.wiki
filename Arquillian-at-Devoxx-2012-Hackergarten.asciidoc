@@ -33,7 +33,7 @@ Post 1:
 What is the purpose of the Hackergarten?
 
 Event Logistics: 
-* * When
+* When
 * Where
 * Who will be there from Arquillian Crew
 
