@@ -49,8 +49,8 @@ How will the Hackergarten operate/What to expect at the event?
 Encourage others to add their ideas to the wikipage
 
 How to stay in touch during the event:
-#hackdevoxx
-Twitter handles and G+ page for more announcements/updates
+* #hackdevoxx
+* Twitter handles and G+ page for more announcements/updates
 Stay tuned for additional information about the different hack idea initiatives
 
 Post 2: Spotlight Bartosz's talk at Devoxx
