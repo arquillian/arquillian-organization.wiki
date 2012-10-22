@@ -28,48 +28,65 @@ Arquillian Mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://githu
 
 == Arquillian Hackergarten Blog Posts
 
-Post 1:
+*Post 1* Title TBD
 
-What is the purpose of the Hackergarten?
+*What is the purpose of the Hackergarten?*
 
-Event Logistics: 
+** Text needed
+
+*Event Logistics*
+
 * When
 * Where
 * Who will be there from Arquillian Crew
 
-Who should participate:
+*Who should participate*
+
 * Arquillian is just one of many, many great projects that will be represented at the Hackergarten
 * Did we mention it is free? If you want to hack on Arquillian code, brainstorm and prototype new features for Arquillian or integration your favorite project with Arquillian, get hands on coding experience, meet other Arquillian developers and can get to Antwerp...
 
-What does the Arquillian community hope to achieve at the Hackergarten?
-* Hack ideas (link to wiki page)
+* What does the Arquillian community hope to achieve at the Hackergarten?*
 
-How will the Hackergarten operate/What to expect at the event?
+* Text needed
 
-Encourage others to add their ideas to the wikipage
+*Hack ideas (link to wiki page)*
 
-How to stay in touch during the event:
+** Hack idea 1, 2, 3, ....
+
+*How will the Hackergarten operate/What to expect at the event?*
+
+* Text needed
+
+*Encourage others to add their ideas to the wikipage*
+
+*Text needed
+
+*How to stay in touch during the event*
+
 * #hackdevoxx
 * Twitter handles and G+ page for more announcements/updates
 Stay tuned for additional information about the different hack idea initiatives
 
-Post 2: Spotlight Bartosz's talk at Devoxx
-Post 3: Spotlight other testing talks at Devoxx (John, Alex, ...)
-Post 4: Spotlight Arquillian BOF at Devoxx
+*Post 2* Spotlight Bartosz's talk at Devoxx
+*Post 3* Spotlight other testing talks at Devoxx (John, Alex, ...)
+*Post 4* Spotlight Arquillian BOF at Devoxx
 
-Posts 5-X: Spotlight Hackergarten ideas
-Content template: Hackergarten idea announcement and requirements
+*Posts 5-X* Spotlight Hackergarten ideas
+
+_Content template for Hackergarten idea announcement and requirements_
+
 * Hack idea with link to hack idea wikipage
 * Brief statement about how the integration/merging or development of this goal benefits coders and the community(s)
 * Short background information about each project/key concepts involved in integration/development hack goal
 * One to three specific technical ideas about how to get started with this idea to jump start hacking on this goal
 * Requirements and source information
-** Ex: What APIs need to be exposed, etc.
+** Ex. What APIs need to be exposed, etc.
 * Who will be onsite to help with this goal? 
 ** Module lead, their social media of choice, etc.
 ** Link to G+ event invite
 
-Planning Tasks:
+_Spotlight Planning Tasks_
+
 * Refine template
 * Write example Hack Idea Spotlight
 * Send invitation and directions (where to find template, pull request, timeline, picture) to appropriate people
