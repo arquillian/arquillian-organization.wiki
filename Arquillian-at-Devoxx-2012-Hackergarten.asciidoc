@@ -1,28 +1,80 @@
-Arquillian is participating (alongside other projects) in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten] organized by http://jroller.com/aalmiray[Andres Almiray].
+Arquillian is participating (alongside a ton of other great projects) in the http://lanyrd.com/2012/devoxx/syzdq/[Devoxx 2012 Hackergarten] organized by http://jroller.com/aalmiray[Andres Almiray].
 
 link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
 
 == Event details
 
-Date:: Tues, Nov 13, 9:30 - 18:30 CET
-Price:: Free (you don't need a pass to Devoxx to attend this event)
+Date:: Tuesday, November 13, 9:30 - 18:30 CET
+Price:: Free! You don't need a pass to Devoxx to attend this event.
 Venue:: http://www.devoxx.com/download/attachments/6391721/Devoxx2012-Floor-Plan.jpg[Area 1 and 2] (enclosed rooms at the far end of the expo floor on lower level of http://www.devoxx.com/display/DV12/Venue[Metropolis])
-Announcement:: http://www.devoxx.com/display/DV12/2012/09/25/More+Space+and+Content
-Session page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
-About Hackergarten:: http://hackergarten.net
-Organizer:: http://jroller.com/aalmiray[Andres Almiray]
-Arquillian mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
+Devoxx Official Hackergarten Page:: http://www.devoxx.com/display/DV12/2012/09/25/More+Space+and+Content
+Hackergarten Page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
+What is a Hackergarten?:: http://hackergarten.net
+Hackergarten Leader:: http://jroller.com/aalmiray[Andres Almiray]
+Arquillian Mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
 
-== What the event team could help provide
+== Room Logistics and Infrastructure
 
-* Local file server (router & harddrive(s))
-* Harddrive with full copy of Maven repositories (both Central & JBoss)
-* Extra ethernet cords for tethering computers together (faster file transfer)
-* Promotion for event (there's a lot going on a Devoxx, so we need to make the benefit clear; since this is a free event, it may be best to reach out to people *not* attending Devoxx)
-* On-site technical assistant (can track down resolution of problems that might occur, such as an internet outage, missing cords, etc)
-* Information card with details of the event and how it will be run
-* Table cards that identify the idea a group is working on, for people joining late
-* Swag and minicards
+* Find/purchase a router and terabyte (minimum) harddrive to set up as a nexus mirror/local file server, directly plugged into an ethernet hardline
+** Next Action: Contact Stephan and Andres and ask them 1. will a hardline will be available in the room? 2. will we be able to plug into it? 3. can they provide the computer/harddrive and router or similar equipment? 4. can they set up the nexus mirror?
+* Compile list of infrastructure resources to set up/download on mirror/filer server
+** Possible infrastructure/resources: Jenkins, git repos, AS, Glassfish, Forge, JBoss Tools, VM images, Virtual Box, Fedora Java spin with tweaked script
+* Once resource list is finalized, download and set up appropriate infrastructure on the mirror/file server
+* Team members should bring extra ethernet cords for tethering computers together (faster file transfer) if they have any
+* Write instructions for hooking computers together and sharing ethernet/wifi
+* Designate on-site technical assistant (can track down resolution of problems that might occur, such as an internet outage, missing cords, etc)
+* Next Action: Contact Andres and ask him if we should do information card with details of the event and how it will be run
+* Next Action: Contact Stefan and ask him if blank stock/tent cards will be provided (or enough whiteboards) so that tables/areas can be clearly labeled with what that group is working on for people joining late
+
+== Arquillian Hackergarten Blog Posts
+
+Post 1:
+
+What is the purpose of the Hackergarten?
+
+Event Logistics: 
+* When
+* Where
+* Who will be there from Arquillian Crew
+
+Who should participate:
+* Arquillian is just one of many, many great projects that will be represented at the Hackergarten
+* Did we mention it is free? If you want to hack on Arquillian code, brainstorm and prototype new features for Arquillian or integration your favorite project with Arquillian, get hands on coding experience, meet other Arquillian developers and can get to Antwerp...
+
+What does the Arquillian community hope to achieve at the Hackergarten?
+* Hack ideas (link to wiki page)
+
+How will the Hackergarten operate/What to expect at the event?
+
+Encourage others to add their ideas to the wikipage
+
+How to stay in touch during the event:
+#hackdevoxx
+Twitter handles and G+ page for more announcements/updates
+Stay tuned for additional information about the different hack idea initiatives
+
+Post 2: Spotlight Bartosz's talk at Devoxx
+Post 3: Spotlight other testing talks at Devoxx (John, Alex, ...)
+Post 4: Spotlight Arquillian BOF at Devoxx
+
+Posts 5-X: Spotlight Hackergarten ideas
+Content template: Hackergarten idea announcement and requirements
+* Hack idea with link to hack idea wikipage
+* Brief statement about how the integration/merging or development of this goal benefits coders and the community(s)
+* Short background information about each project/key concepts involved in integration/development hack goal
+* One to three specific technical ideas about how to get started with this idea to jump start hacking on this goal
+* Requirements and source information
+** Ex: What APIs need to be exposed, etc.
+* Who will be onsite to help with this goal? 
+** Module lead, their social media of choice, etc.
+** Link to G+ event invite
+
+Planning Tasks:
+* Refine template
+* Write example Hack Idea Spotlight
+* Send invitation and directions (where to find template, pull request, timeline, picture) to appropriate people
+** Ideas to be spotlighted: Arquillian + Eclipse, Arquillian Persistence + NoSQL Unit (Bartosz), Arquillian + Theusidius (sp?), Arquillian + REST, Arquillian + test filtering, Arquillian + GWT
+* Schedule posts to be released
 
 == Purpose
 
