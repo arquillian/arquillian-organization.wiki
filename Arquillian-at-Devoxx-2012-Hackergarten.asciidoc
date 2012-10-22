@@ -68,7 +68,9 @@ Arquillian Mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://githu
 Stay tuned for additional information about the different hack idea initiatives
 
 *Post 2* Spotlight Bartosz's talk at Devoxx
+
 *Post 3* Spotlight other testing talks at Devoxx (John, Alex, ...)
+
 *Post 4* Spotlight Arquillian BOF at Devoxx
 
 *Posts 5-X* Spotlight Hackergarten ideas
