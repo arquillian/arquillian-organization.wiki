@@ -6,6 +6,8 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * https://community.jboss.org/thread/199115[Rule-based test filtering]
 * Arquillian Drone + FitNesse (http://iapazmino.me/2012/09/30/the-many-tools-for-testing/[Proposal])
 * Arquillian Drone + https://github.com/FluentLenium/FluentLenium[FluentLenium]
+* Arquillian Drone + Thucydides
+* Arquillian Persistence + NoSQLUnit
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker.
 
