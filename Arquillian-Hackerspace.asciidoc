@@ -13,7 +13,7 @@ To avoid duplicating ideas over many pages, the ideas are captured in two pages.
 * link:Hack-Ideas[Hack Ideas]
 * Hack Ideas Archive
 
-== Materials
+== Materials for Hack Starter Kit
 
 These pages provide materials to prepare for the hackathon.
 
