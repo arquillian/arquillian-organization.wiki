@@ -1,0 +1,65 @@
+== What is a Content Template?
+
+A content template is an outline for a specific type of document, in this case a blog post spotlighting an Arquillian Hackergarten idea, that provides structure and formatting tips as well as suggestions about the information that should be included in this blog post that would make it extremely useful to readers and potential attendees. Its purpose is too also help the author write a well-structured and complete post as quickly as possible. 
+
+== How do I use this Template?
+
+There are several ways to use this template for a Devoxx Hackergarten Idea Announcement.
+1. Use the textile template found here, complete the information for your Idea, and submit a pull request to the Arquillian website.
+2. On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph announcing your idea, link to your post and submit a pull request on the Arquillian website.
+
+Feel free to add or modify the sections and information included in your post. A content template is to help you get started and to remind you about the important information that should be included but it is not a rigid structure that must be followed. I won't shoot you with a ray gun.
+
+== Content Template
+
+=== Blog Post Title
+Example: Create hooks for CoffeeScript in Drone at Devoxx Hackergarten
+
+=== First paragraph launches the idea
+This is where you propose your Hackergarten idea in 2-4 sentences. What is your idea? How could this idea be accomplished? 
+This is not where you would give the history of Drone and the history of CoffeeScript or describe what they are.
+
+=== Second paragraph provides key component(s) background
+Short background information about each project/key concepts involved in integration/development hack goal, but not every component! 
+What is Drone? (1 sentence)
+What does Drone do? (Most important use case that would apply to idea, 1 sentence)
+What is CoffeeScript? (1 sentence)
+What does CoffeeScript? (Most important use case that would apply to idea, 1 sentence)
+
+=== Third Paragraph tells us why the completion of this idea would help testers
+In 2-3 sentences explain why you think this idea is worth exploring. 
+Example: What problem would creating CoffeeScript hooks in Drone solve? Why would integrating CoffeeScript and Drone be awesome? How would the completion of this idea help coders and the testing community?
+
+=== Fourth Paragraph seeds idea's engineering considerations
+What are some of architectural or technical questions that need to be answered to implement this idea? 
+Example: What would be the best way (speed, flexibility, etc.) to expose Drone whirlygigs to CoffeeScript spills? Are we going to need Cloud access to develop this idea? Are the necessary APIs exposed?
+
+=== Fifth Paragraph defines idea scope
+Some of these questions may not be applicable, or maybe you should ask them in the blog post and direct them to starting a conversation on issue x, forum thread y, or somewhere else.
+How will we know if the idea is working? Prepare or identify code or an example to be tested. Test new code on beer advisor to see if integration works.
+
+=== Sixth Paragraph lets us know who you are and how you will be involved
+Who will be at the Hackergarten to drive and help with this idea? How to get in touch with them before and during the event (social media of choice)
+
+=== Bullet list of information and materials hackers should review prior to event
+
+Pre-Hackergarten Checklist:
+Links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc.
+Review and watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
+Review API and SPI information here.
+Download Arq and Coffeescript Repos here
+
+=== List of General Hackergarten Logistics
+When:
+Where:
+Social:
+Tag:
+Event RSVP:
+
+Devoxx Overview:
+
+== Next Steps
+
+Once you've written your idea announcement submit your pull request. If you haven't heard from xxx, ping us. We'll let you know when the article will be published so that you can then link to it via other publishing methods.
+
+Also let us know if new information arises after publication (we can do follow ups).
