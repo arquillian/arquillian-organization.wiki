@@ -18,8 +18,9 @@ To avoid duplicating ideas over many pages, the ideas are captured in two pages.
 These pages provide materials to prepare for the hackathon.
 
 * http://arquillian.org/guides/getting_started[Arquillian Getting Started Guide]
-* Hackathon Virtual Machine
-* Fedora Java Spin
+* API and SPI Documentation
+* Fedora Java Spin (perhaps Arquillian Development Spin)
+* Hackathon Virtual Machine (can be created from the Spin)
 
 == Running a successful event
 
