@@ -12,6 +12,7 @@ Hackergarten Page on Lanyrd:: http://lanyrd.com/2012/devoxx/syzdq
 What is a Hackergarten?:: http://hackergarten.net
 Hackergarten Leader:: http://jroller.com/aalmiray[Andres Almiray]
 Arquillian Mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], http://github.com/bartoszmajsak[Bartosz Majsak]
+Active Hacks:: TBD
 
 == Room Logistics and Infrastructure
 
