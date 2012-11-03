@@ -8,7 +8,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Arquillian Drone + https://github.com/FluentLenium/FluentLenium[FluentLenium]
 * Arquillian Drone + http://thucydides.info[Thucydides]
 * Arquillian Persistence + https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
-* Arquillian support for http://androidtransfuse.org/[Android Transfuse](https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
+* Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker or the list of https://community.jboss.org/wiki/GSoC12Ideas#Category_Testing[Arquillian GSoC proposals].
