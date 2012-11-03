@@ -15,15 +15,19 @@ Feel free to add or modify the sections and information included in your post. A
 
 == Content Template
 
-=== File header (i.e., front matter)
+=== Header (i.e., front matter)
 
 The title, author and tags of the post are located with the textile file's header (also called "front matter"). The header is marked by three hypens above and below the lines of data.
 
-==== Blog Post Title
+==== Title
 
 Include the name of the hack idea and, optionally, the event name, in the title. Hack ideas are often kicked off at a hackerspace, so you can frame the post around the event to gather initial interest.
 
 Example title:: Hack Idea: Run CoffeeScript tests using Drone
+
+==== Author
+
+The author field should be your github username.
 
 ==== Tags
 
@@ -31,7 +35,7 @@ Include tags hackerspace, concept
 
 Example tags: [hackerspace, concept, drone, coffeescript]
 
-=== Body of post
+=== Body
 
 The remainder of the blog post content is written beneath the header.
 
