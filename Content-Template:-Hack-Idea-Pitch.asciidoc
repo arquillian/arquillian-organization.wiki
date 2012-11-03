@@ -1,6 +1,6 @@
 == What is a Content Template?
 
-A content template outlines a type of document, in this case a blog post for pitching a link:Arquillian-Hackerspace[hackerspace] idea. The purpose of the template is to help you write a well-structured and complete post as quickly as possible.
+A content template outlines a type of document, in this case a blog post for pitching a hack idea (typically in preparation for a link:Arquillian-Hackerspace[hackerspace] event). The purpose of the template is to help you write a well-structured and complete post as quickly as possible.
 
 The template below lists the post's sections, the information each section should contain (as well as questions/prompts to help you write the relevant details), optional boilerplate text and formatting tips.
 
