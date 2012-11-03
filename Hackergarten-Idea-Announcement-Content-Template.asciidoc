@@ -1,65 +1,106 @@
 == What is a Content Template?
 
-A content template is an outline for a specific type of document, in this case a blog post spotlighting an Arquillian Hackergarten idea, that provides structure and formatting tips as well as suggestions about the information that should be included in this blog post that would make it extremely useful to readers and potential attendees. Its purpose is too also help the author write a well-structured and complete post as quickly as possible. 
+A content template outlines a type of document, in this case a blog post proposing an Arquillian Hackergarten idea. The template below lists the post's sections, the information each section should contain (as well as questions/prompts to help you write the relevant details), optional boilerplate text, and formatting tips. The template's purpose is to help you write a well-structured and complete post as quickly as possible.
 
 == How do I use this Template?
 
 There are several ways to use this template for a Devoxx Hackergarten Idea Announcement.
-1. Use the textile template found here, complete the information for your Idea, and submit a pull request to the Arquillian website.
+
+1. Start with the hackergarten textile template. Technical documentation about the template is in the zzz Section of the website wiki. Write your post using textile within the template and submit a pull request to the Arquillian website.
+
 2. On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph announcing your idea, link to your post and submit a pull request on the Arquillian website.
 
-Feel free to add or modify the sections and information included in your post. A content template is to help you get started and to remind you about the important information that should be included but it is not a rigid structure that must be followed. I won't shoot you with a ray gun.
+Feel free to add or modify the sections and information included in your post. A content template should help you start writing content and remind you to include necessary information but it is not a rigid structure that must be used only as presented. Ike won't shoot you with his ray gun if you structure you post differently or have ideas that would make the template even better!
 
 == Content Template
 
+=== Textile file header
+
 === Blog Post Title
-Example: Create hooks for CoffeeScript in Drone at Devoxx Hackergarten
+The title is located in the header of the .textile file.
+Include text "at Devoxx 2012 Hackergarten" in title to make searching easier
 
-=== First paragraph launches the idea
-This is where you propose your Hackergarten idea in 2-4 sentences. What is your idea? How could this idea be accomplished? 
-This is not where you would give the history of Drone and the history of CoffeeScript or describe what they are.
+Example title: Create hooks for CoffeeScript in Drone at Devoxx 2012 Hackergarten
 
-=== Second paragraph provides key component(s) background
-Short background information about each project/key concepts involved in integration/development hack goal, but not every component! 
+=== Tags
+The tags are located in the header of the .textile file.
+Include tags devoxx, announcement
+
+Example tags: [devoxx, announcement, drone, coffeescript]
+
+=== Body of post
+The rest of the blog post content is written beneath the header
+
+*First paragraph launches the idea*
+This is where you propose your Hackergarten idea in 2-4 sentences. 
+
+Prompts:
+What is your idea? 
+How could this idea be accomplished? 
+_This is not where you describe the history of testing, Java or other concepts related to your idea._
+
+*Second paragraph provides minimal background information about the idea's main components*
+Brief background information about each project/key component necessary to the idea's development.
+
+Prompts using example:
 What is Drone? (1 sentence)
 What does Drone do? (Most important use case that would apply to idea, 1 sentence)
 What is CoffeeScript? (1 sentence)
-What does CoffeeScript? (Most important use case that would apply to idea, 1 sentence)
+What does CoffeeScript do? (Most important use case that would apply to idea, 1 sentence)
 
-=== Third Paragraph tells us why the completion of this idea would help testers
-In 2-3 sentences explain why you think this idea is worth exploring. 
-Example: What problem would creating CoffeeScript hooks in Drone solve? Why would integrating CoffeeScript and Drone be awesome? How would the completion of this idea help coders and the testing community?
+*Third paragraph tells us why the completion of this idea would help testers*
+In 2-3 sentences explain why you think this idea is worth exploring.
 
-=== Fourth Paragraph seeds idea's engineering considerations
-What are some of architectural or technical questions that need to be answered to implement this idea? 
-Example: What would be the best way (speed, flexibility, etc.) to expose Drone whirlygigs to CoffeeScript spills? Are we going to need Cloud access to develop this idea? Are the necessary APIs exposed?
+Prompts using example: 
+What problem would creating CoffeeScript hooks in Drone solve? 
+Why would integrating CoffeeScript and Drone be awesome? 
+How would the completion of this idea help developers and/or the testing community?
 
-=== Fifth Paragraph defines idea scope
-Some of these questions may not be applicable, or maybe you should ask them in the blog post and direct them to starting a conversation on issue x, forum thread y, or somewhere else.
-How will we know if the idea is working? Prepare or identify code or an example to be tested. Test new code on beer advisor to see if integration works.
+*Fourth paragraph seeds idea's engineering considerations*
+Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster at Devoxx if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc where they can discuss the considerations.
 
-=== Sixth Paragraph lets us know who you are and how you will be involved
-Who will be at the Hackergarten to drive and help with this idea? How to get in touch with them before and during the event (social media of choice)
+The considerations can be posed as questions and formatted as an ordered or unordered list.
 
-=== Bullet list of information and materials hackers should review prior to event
+Example: 
+. What would be the best way (speed, flexibility, etc.) to expose Drone whirlygigs to CoffeeScript spills? 
+. Are we going to need Cloud access to develop this idea? 
+. Do any APIs need to be exposed?
 
-Pre-Hackergarten Checklist:
-Links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc.
-Review and watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
-Review API and SPI information here.
-Download Arq and Coffeescript Repos here
+*Fifth paragraph defines idea scope and results*
+Some of the questions below may not be applicable to your idea. Or, like the engineering considerations section, you may want to ask these questions in the blog post and direct the readers to a ticket/forum thread/wikipage/etc where they can discuss the scope and results.
 
-=== List of General Hackergarten Logistics
+Prompts:
+How will we know if the idea is working? 
+Can we prepare or identify code or an example to test with the idea? 
+
+*Sixth paragraph introduces you to your readers*
+Who are you?
+Will you be at the Hackergarten and available to help with this idea?
+How should people get in touch with you before and during the event (i.e. what's your handle on your social media venue of choice)?
+
+*Bullet list of information and materials hackers should review prior to event*
+
+This list (think of it as a checklist an astronaut would run through before launching into orbit) should include links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc.
+
+Examples
+. Review API and SPI information here
+. Download Arq and Coffeescript Repos here
+. Review and watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
+
+*List of general hackergarten facts*
 When:
 Where:
-Social:
-Tag:
+Devoxx URL:
+Hashtag: #hackdevoxx
+Twitter: @devoxx, @aslakknutsen
+G+:
+Lanyrd:
 Event RSVP:
-
-Devoxx Overview:
 
 == Next Steps
 
 Once you've written your idea announcement submit your pull request. If you haven't heard from xxx, ping us. We'll let you know when the article will be published so that you can then link to it via other publishing methods.
 
 Also let us know if new information arises after publication (we can do follow ups).
+
+If you have any questions about this template, contact Sarah (graphitefriction).
