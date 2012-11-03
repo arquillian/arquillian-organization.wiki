@@ -1,14 +1,14 @@
-This is the companion wiki for Arquillian Hackathon events (also called Hackfest or Hackergarten). The pages in this section provide information about the events, a catalog of ideas to explore and notes and summaries from past events.
+This is the companion wiki for Arquillian Hackerspace events (also called Hackfests, Hackathons, and Hackergartens). The pages in this section provide information about the events, a catalog of ideas to explore and notes and summaries from past events.
 
 == Events
 
-Here are the official pages for each event. Feel free to add a page if you are organizing an hackathon.
+Here are the official pages for each event. Feel free to add a page if you are organizing a hackathon.
 
 * link:Arquillian-at-Devoxx-2012-Hackergarten[Arquillian at Devoxx 2012 Hackergarten]
 
 == Ideas
 
-To avoid duplicating ideas over many pages, the ideas are captured in two pages. One page is for ideas to explore. The other page is an archive of ideas that have been finished, with links to the completed work.
+To avoid misplacing or duplicating ideas over multiple pages, Hackerspace ideas should be captured on one of two pages. The Hack Ideas page lists ideas in conception, planning, or in active development. The second page, Hack Ideas Archive, lists the ideas that have been completed with links to their code and documentation. 
 
 * link:Hack-Ideas[Hack Ideas]
 * Hack Ideas Archive
