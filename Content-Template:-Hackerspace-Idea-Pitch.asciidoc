@@ -1,38 +1,43 @@
 == What is a Content Template?
 
-A content template outlines a type of document, in this case a blog post proposing an Arquillian Hackergarten idea. The template below lists the post's sections, the information each section should contain (as well as questions/prompts to help you write the relevant details), optional boilerplate text, and formatting tips. The template's purpose is to help you write a well-structured and complete post as quickly as possible.
+A content template outlines a type of document, in this case a blog post for pitching a link:Arquillian-Hackerspace[hackerspace] idea. The purpose of the template is to help you write a well-structured and complete post as quickly as possible.
 
-== How do I use this Template?
+The template below lists the post's sections, the information each section should contain (as well as questions/prompts to help you write the relevant details), optional boilerplate text and formatting tips.
 
-There are several ways to use this template for a Devoxx Hackergarten Idea Announcement.
+== How do I use this template?
 
-1. Start with the hackergarten textile template. Technical documentation about the template is in the zzz Section of the website wiki. Write your post using textile within the template and submit a pull request to the Arquillian website.
+There are several ways to use this template for a Hackerspace idea pitch.
 
-2. On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph announcing your idea, link to your post and submit a pull request on the Arquillian website.
+. Start with the hackerspace_idea_pitch.textile template. Technical documentation about the template is in the zzz Section of the website wiki. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the Arquillian website.
+. On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph pitching your idea, link to your post and submit a pull request on the Arquillian website.
 
-Feel free to add or modify the sections and information included in your post. A content template should help you start writing content and remind you to include necessary information but it is not a rigid structure that must be used only as presented. Ike won't shoot you with his ray gun if you structure you post differently or have ideas that would make the template even better!
+Feel free to add or modify the sections and information included in your post. A content template should help you start writing content and remind you to include necessary information but _it is not a rigid structure_. Ike won't shoot you with his ray gun if you structure you post differently or have ideas that would make the template even better!
 
 == Content Template
 
-=== Textile file header
-The title, author and tags of the post are located with the .textile file's header.
+=== File header (i.e., front matter)
+
+The title, author and tags of the post are located with the textile file's header (also called "front matter"). The header is marked by three hypens above and below the lines of data.
 
 ==== Blog Post Title
-Include text "at Devoxx 2012 Hackergarten" in title to make searching easier
 
-Example title: Create hooks for CoffeeScript in Drone at Devoxx 2012 Hackergarten
+Include the name of the hack idea and, optionally, the event name, in the title.
+
+Example title:: Hack Idea: Run CoffeeScript tests using Drone
 
 ==== Tags
-Include tags devoxx, announcement
 
-Example tags: [devoxx, announcement, drone, coffeescript]
+Include tags hackerspace, concept
+
+Example tags: [hackerspace, concept, drone, coffeescript]
 
 === Body of post
+
 The remainder of the blog post content is written beneath the header.
 
 *First paragraph launches the idea*
 
-This is where you propose your Hackergarten idea in 2-4 sentences. This is not where you describe the history of testing, Java or other concepts related to your idea.
+This is where you propose your hackerspace idea in 2-4 sentences. This is *not* where you describe the history of testing, Java or other concepts related to your idea ;)
 
 _Prompts_
 
@@ -68,15 +73,15 @@ How would the completion of this idea help developers and/or the testing communi
 
 *Fourth paragraph seeds idea's engineering considerations*
 
-Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster at Devoxx if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the considerations.
+Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the considerations.
 
 The considerations can be posed as questions and formatted as an ordered or unordered list.
 
 _Example_ 
 
 . What would be the best way (speed, flexibility, etc.) to expose Drone whirlygigs to CoffeeScript spills? 
-. Are we going to need Cloud access to develop this idea? 
-. Do any APIs need to be exposed?
+. Are we going to need cloud access to develop this idea? 
+. Do any Arquillian or Arquillian Extension APIs need to be used?
 
 *Fifth paragraph defines idea scope and results*
 
@@ -96,7 +101,7 @@ _Prompts_
 
 Who are you?
 
-Will you be at the Hackergarten and available to help with this idea?
+Will you be at the event and available to help with this idea?
 
 How should people get in touch with you before and during the event (i.e. what's your handle on your social media venue of choice)?
 
@@ -108,18 +113,18 @@ _Examples_
 
 . Review API and SPI information here
 . Download Arquillian and Coffeescript repositories here
-. Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
+. Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to the event. Feel free to add your suggestions and questions.
 
-*List of general hackergarten facts*
+*List of general hackerspace facts*
 
-When:
-Where:
-Devoxx URL:
-Hashtag: #hackdevoxx
-Twitter: @devoxx, @aslakknutsen
-G+:
-Lanyrd:
-Event RSVP:
+* When:
+* Where:
+* Conference URL:
+* Hashtag: (example: #hackdevoxx)
+* Twitter: 
+* G+:
+* Lanyrd:
+* Event RSVP:
 
 == Next Steps
 
@@ -127,4 +132,4 @@ Once you've written your idea announcement submit your pull request. If you have
 
 Also let us know if new information arises after publication (we can do follow ups).
 
-If you have any questions about this template, contact Sarah (graphitefriction).
+If you have any questions about this template, contact http://github.com/graphitefriction[Sarah (graphitefriction)].
