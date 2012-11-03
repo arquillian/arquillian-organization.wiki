@@ -4,12 +4,15 @@ This wiki is intended for project guidance and future crazy ideas. Dream on!
 
 TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] tab above for a complete list.
 
-== Contributing to Arquillian
+== Contribute to Arquillian
+
+=== Launch a testing event
 
 * link:wiki/Arquillian-Hackerspace[Arquillian Hackerspace]
-* link:wiki/Module-Lead-Handbook[Module Lead Handbook] (in development)
 
-=== Content templates
+=== Chronicle your Arquillian and testing adventures
+
+*Content templates*
 
 * link:wiki/Content-Template:-Hack-Idea-Pitch[Hack Idea Pitch]
 * Event Announcement (coming soon)
@@ -20,7 +23,11 @@ TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] ta
 * Workshop Report (coming soon)
 * What else do we want to consistently write about on the Arquillian blog?
 
-== Future
+=== Test new frontiers
+
+* link:wiki/Module-Lead-Handbook[Module Lead Handbook] (in development)
+
+== Future Adventures
 
 * link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
 * link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
