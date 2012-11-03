@@ -10,10 +10,10 @@ Feel free to add or modify the sections and information suggested in the templat
 
 There are several ways to use this template for a hack idea pitch.
 
-. Start with the hackerspace_idea_pitch.textile template. The template's technical documentation is located under the zzz section of the website readme. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the Arquillian website.
+. Start with the hackerspace_idea_pitch.textile template. The template's technical documentation is located under the Writing a Hack Idea Pitch section of the link:http://github.com/arquillian/arquillian.github.com/blob/develop/README.textile[Arquillian website README]. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the link:http://github.com/arquillian/arquillian.github.com[Arquillian website].
 . On your own blog, fill in the information for each section and publish the post. Then, on the Arquillian blog, write a brief paragraph introducing your idea, include a link to your original post, and submit a pull request to the Arquillian website.
 
-== Content Template
+== Content template
 
 The hackerspace_idea_pitch.textile template is located in the Arquillian website repository.
 
@@ -132,9 +132,13 @@ _Examples_
 * Lanyrd:
 * Event RSVP:
 
-== Next Steps
+== Hack idea pitch post example
 
-Once you've written your hack idea pitch, submit your pull request to the Arquillian website. If you haven't don't hear from a member of the Arquillian team in 24 hours, feel free to ping us. We understand event related information is time sensitive. We'll let you know when the article will be published so that you can then link to it and publicize your idea via other publishing methods.
+Coming soon.
+
+== Next steps
+
+Once you've written your hack idea pitch, submit your pull request to the link:http://github.com/arquillian/arquillian.github.com[Arquillian website]. If you don't hear from a member of the Arquillian team within 24 hours, feel free to ping us. We understand event related information is time sensitive. We'll let you know when the article will be published so that you can then link to it and publicize your idea via other publishing methods.
 
 Also let us know if new information arises after publication (we can do follow ups).
 
