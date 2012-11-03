@@ -1,23 +1,25 @@
-== What is a Content Template?
+== What is a content template?
 
-A content template outlines a type of document, in this case a blog post for pitching a hack idea (often in preparation for a link:Arquillian-Hackerspace[hackerspace] event). The purpose of the template is to help you write a well-structured and complete post as quickly as possible.
+A content template outlines a type of document, in this case a blog post for pitching a hack idea (often in preparation for a link:Arquillian-Hackerspace[hackerspace] event). The purpose of the template is to help you write a well-structured and informative post as quickly as possible.
 
 The template below lists the post's sections, the information each section should contain (as well as questions/prompts to help you write the relevant details), optional boilerplate text and formatting tips.
+
+Feel free to add or modify the sections and information suggested in the template when you write your post. A content template should help you start writing content and remind you to include necessary information but _it is not a rigid structure_. Ike won't shoot you with his ray gun if you organize your post differently or think up ways to make the template even better!
 
 == How do I use this template?
 
 There are several ways to use this template for a hack idea pitch.
 
-. Start with the hackerspace_idea_pitch.textile template. Technical documentation about the template is in the zzz Section of the website wiki. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the Arquillian website.
-. On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph pitching your idea, link to your post and submit a pull request on the Arquillian website.
-
-Feel free to add or modify the sections and information included in your post. A content template should help you start writing content and remind you to include necessary information but _it is not a rigid structure_. Ike won't shoot you with his ray gun if you structure you post differently or have ideas that would make the template even better!
+. Start with the hackerspace_idea_pitch.textile template. The template's technical documentation is located under the zzz section of the website readme. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the Arquillian website.
+. On your own blog, fill in the information for each section and publish the post. Then, on the Arquillian blog, write a brief paragraph introducing your idea, include a link to your original post, and submit a pull request to the Arquillian website.
 
 == Content Template
 
+The hackerspace_idea_pitch.textile template is located in the Arquillian website repository.
+
 === File header (i.e., front matter)
 
-The title, author and tags of the post are located with the textile file's header (also called "front matter"). The header is marked by three hypens above and below the lines of data.
+The title, author and tags of the post are located with the textile file's header (also called "front matter"). The header is marked by three hyphens above and below the lines of data.
 
 ==== Title
 
@@ -31,13 +33,13 @@ The author field should be your github username.
 
 ==== Tags
 
-Include tags hackerspace, concept
+Include tags hackerspace, concept.
 
 Example tags: [hackerspace, concept, drone, coffeescript]
 
 === File body
 
-The remainder of the blog post content is written beneath the header.
+The remainder of the blog post content is written beneath the file header.
 
 *First paragraph launches the idea*
 
@@ -117,7 +119,7 @@ _Examples_
 
 . Review API and SPI information here
 . Download Arquillian and Coffeescript repositories here
-. Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to the event. Feel free to add your suggestions and questions.
+. Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to the event. Feel free to add suggestions and questions.
 
 *List of general hackerspace facts*
 
@@ -132,7 +134,7 @@ _Examples_
 
 == Next Steps
 
-Once you've written your idea announcement submit your pull request. If you haven't heard from xxx, ping us. We'll let you know when the article will be published so that you can then link to it via other publishing methods.
+Once you've written your hack idea pitch, submit your pull request to the Arquillian website. If you haven't don't hear from a member of the Arquillian team in 24 hours, feel free to ping us. We understand event related information is time sensitive. We'll let you know when the article will be published so that you can then link to it and publicize your idea via other publishing methods.
 
 Also let us know if new information arises after publication (we can do follow ups).
 
