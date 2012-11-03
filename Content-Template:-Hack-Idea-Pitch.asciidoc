@@ -6,7 +6,7 @@ The template below lists the post's sections, the information each section shoul
 
 == How do I use this template?
 
-There are several ways to use this template for a Hackerspace idea pitch.
+There are several ways to use this template for a hack idea pitch.
 
 . Start with the hackerspace_idea_pitch.textile template. Technical documentation about the template is in the zzz Section of the website wiki. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the Arquillian website.
 . On your own blog, fill in the information for each section and publish the post. Then write a brief paragraph pitching your idea, link to your post and submit a pull request on the Arquillian website.
