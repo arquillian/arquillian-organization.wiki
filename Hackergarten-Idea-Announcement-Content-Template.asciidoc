@@ -15,79 +15,103 @@ Feel free to add or modify the sections and information included in your post. A
 == Content Template
 
 === Textile file header
+The title, author and tags of the post are located with the .textile file's header.
 
-=== Blog Post Title
-The title is located in the header of the .textile file.
+==== Blog Post Title
 Include text "at Devoxx 2012 Hackergarten" in title to make searching easier
 
 Example title: Create hooks for CoffeeScript in Drone at Devoxx 2012 Hackergarten
 
-=== Tags
-The tags are located in the header of the .textile file.
+==== Tags
 Include tags devoxx, announcement
 
 Example tags: [devoxx, announcement, drone, coffeescript]
 
 === Body of post
-The rest of the blog post content is written beneath the header
+The remainder of the blog post content is written beneath the header.
 
 *First paragraph launches the idea*
-This is where you propose your Hackergarten idea in 2-4 sentences. 
 
-Prompts:
+This is where you propose your Hackergarten idea in 2-4 sentences. This is not where you describe the history of testing, Java or other concepts related to your idea.
+
+_Prompts_
+
 What is your idea? 
+
 How could this idea be accomplished? 
-_This is not where you describe the history of testing, Java or other concepts related to your idea._
 
 *Second paragraph provides minimal background information about the idea's main components*
+
 Brief background information about each project/key component necessary to the idea's development.
 
-Prompts using example:
+_Prompts using example_
+
 What is Drone? (1 sentence)
+
 What does Drone do? (Most important use case that would apply to idea, 1 sentence)
+
 What is CoffeeScript? (1 sentence)
+
 What does CoffeeScript do? (Most important use case that would apply to idea, 1 sentence)
 
 *Third paragraph tells us why the completion of this idea would help testers*
+
 In 2-3 sentences explain why you think this idea is worth exploring.
 
-Prompts using example: 
+_Prompts using example_
+
 What problem would creating CoffeeScript hooks in Drone solve? 
+
 Why would integrating CoffeeScript and Drone be awesome? 
+
 How would the completion of this idea help developers and/or the testing community?
 
 *Fourth paragraph seeds idea's engineering considerations*
-Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster at Devoxx if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc where they can discuss the considerations.
+
+Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster at Devoxx if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the considerations.
 
 The considerations can be posed as questions and formatted as an ordered or unordered list.
 
-Example: 
+_Example_ 
+
 . What would be the best way (speed, flexibility, etc.) to expose Drone whirlygigs to CoffeeScript spills? 
 . Are we going to need Cloud access to develop this idea? 
 . Do any APIs need to be exposed?
 
 *Fifth paragraph defines idea scope and results*
-Some of the questions below may not be applicable to your idea. Or, like the engineering considerations section, you may want to ask these questions in the blog post and direct the readers to a ticket/forum thread/wikipage/etc where they can discuss the scope and results.
 
-Prompts:
-How will we know if the idea is working? 
-Can we prepare or identify code or an example to test with the idea? 
+Some of the questions below may not be applicable to your idea. Or, like the engineering considerations section, you may want to ask these questions in the blog post and direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the scope and results.
+
+_Prompts_
+
+How will we know if the idea works? 
+
+Can we prepare or identify code or an example to test the idea? 
 
 *Sixth paragraph introduces you to your readers*
+
+Tell us who you are, how you are involved in the Hackergarten and how to find you in 2-3 sentences.
+
+_Prompts_
+
 Who are you?
+
 Will you be at the Hackergarten and available to help with this idea?
+
 How should people get in touch with you before and during the event (i.e. what's your handle on your social media venue of choice)?
 
 *Bullet list of information and materials hackers should review prior to event*
 
-This list (think of it as a checklist an astronaut would run through before launching into orbit) should include links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc.
+This list (think of it as a checklist an astronaut would run through before launching into orbit) should include links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc. participants should review prior to the event.
 
-Examples
+_Examples_
+
 . Review API and SPI information here
-. Download Arq and Coffeescript Repos here
-. Review and watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
+. Download Arquillian and Coffeescript repositories here
+. Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to Devoxx. Feel free to add your suggestions and questions.
 
 *List of general hackergarten facts*
+
 When:
 Where:
 Devoxx URL:
