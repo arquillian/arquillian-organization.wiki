@@ -21,7 +21,7 @@ The title, author and tags of the post are located with the textile file's heade
 
 ==== Blog Post Title
 
-Include the name of the hack idea and, optionally, the event name, in the title.
+Include the name of the hack idea and, optionally, the event name, in the title. Hack ideas are often kicked off at a hackerspace, so you can frame the post around the event to gather initial interest.
 
 Example title:: Hack Idea: Run CoffeeScript tests using Drone
 
