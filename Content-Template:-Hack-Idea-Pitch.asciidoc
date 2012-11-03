@@ -15,7 +15,7 @@ Feel free to add or modify the sections and information included in your post. A
 
 == Content Template
 
-=== Header (i.e., front matter)
+=== File header (i.e., front matter)
 
 The title, author and tags of the post are located with the textile file's header (also called "front matter"). The header is marked by three hypens above and below the lines of data.
 
@@ -35,7 +35,7 @@ Include tags hackerspace, concept
 
 Example tags: [hackerspace, concept, drone, coffeescript]
 
-=== Body
+=== File body
 
 The remainder of the blog post content is written beneath the header.
 
