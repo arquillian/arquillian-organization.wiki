@@ -95,7 +95,7 @@ Can we prepare or identify code or an example to test the idea?
 
 *Sixth paragraph introduces you to your readers*
 
-Tell us who you are, how you are involved in the Hackergarten and how to find you in 2-3 sentences.
+Tell us who you are, how you are involved in the event and how to find you in 2-3 sentences.
 
 _Prompts_
 
