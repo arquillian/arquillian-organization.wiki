@@ -7,13 +7,17 @@ TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] ta
 == Contributing to Arquillian
 
 * link:wiki/Arquillian-Hackerspace[Arquillian Hackerspace]
-* Module Lead Handbook (coming soon)
+* link:wiki/Module-Lead-Handbook[Module Lead Handbook] (in development)
 
 === Content templates
 
 * link:wiki/Content-Template:-Hack-Idea-Pitch[Hack Idea Pitch]
 * Event Announcement (coming soon)
 * Release Note (coming soon)
+* Extension Introduction (coming soon)
+* Feature Introduction (coming soon)
+* Community Member Spotlight (coming soon)
+* Workshop Report (coming soon)
 * What else do we want to consistently write about on the Arquillian blog?
 
 == Future
@@ -21,3 +25,7 @@ TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] ta
 * link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
 * link:wiki/GWT-Testing-Roadmap[GWT Testing Roadmap]
 * link:wiki/JSFUnit.NG[JSFUnit.NG]
+* link:wiki/Future:-Fuzz-and-mutation-testing[Fuzz and Mutation Testing]
+* link:wiki/Future:-Automate-testing-of-BPEL-Processes[Automate testing of BPEL Processes]
+* link:wiki/Future:-performance-testing[Performance Testing]
+* link:wiki/Hack-Ideas[Hack Ideas]
