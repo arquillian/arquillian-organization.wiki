@@ -9,6 +9,13 @@ TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] ta
 * link:wiki/Arquillian-Hackerspace[Arquillian Hackerspace]
 * Module Lead Handbook (coming soon)
 
+=== Content templates
+
+* link:wiki/Content-Template:-Hack-Idea-Pitch[Hack Idea Pitch]
+* Event Announcement (coming soon)
+* Release Note (coming soon)
+* What else do we want to consistently write about on the Arquillian blog?
+
 == Future
 
 * link:wiki/JavaScript-Testing-Roadmap[JavaScript Testing Roadmap]
