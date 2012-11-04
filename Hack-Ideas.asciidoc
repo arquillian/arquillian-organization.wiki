@@ -20,7 +20,7 @@ Deployments should be able to declare eclipse target platforms and p2 installabl
 +
 General idea would be to have a button from IDE where you can share a specific TestCase with some remote 'service'. Possible services could be; Arquillian Issues Tracker, QE Department, Arquillian TestCase Showoff. The plugin should be able to replicate the single TestCase setup as is on the client by reading the Deployment definition + configuration / pom data. The collected data should be packaged up and sent to the 'Service'. The ultimate point would be for someone to be able to fetch a package from the 'service' to explore and run the TestCase locally.
 +
-This would need support for some 'custom service protocol', but could also support the MyLyn Connector Arc to interact with e.g. Jira.
+Eclipse Mylyn provide a Arc for interacting and connecting to services and could be reused for the custom service communication and jira/bugzilla. Mylyn base is included in Eclipse EE download.
 
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker or the list of https://community.jboss.org/wiki/GSoC12Ideas#Category_Testing[Arquillian GSoC proposals].
