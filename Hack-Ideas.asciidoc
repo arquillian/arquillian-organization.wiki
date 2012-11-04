@@ -10,6 +10,11 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Arquillian Persistence + https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
 * Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
+* Arquillian for Eclipse Plugins - is it even useful/possible ?
+   Can Arquillian provide for a nicer/simpler testsetup than maven surefire/PDE test runs do ?
+   Idea would be to have "normal" junit runs and then via Arquillian setup and deploy the necessary bundles into an Eclipse instance automatically and optimally in a way that don't require a restart of the eclipse workbench (not sure osgi/eclipse have enough isolation for this to work)   
+   Deployments should be able to declare eclipse target platforms and p2 installable units (IU) similar to what http://eclipse.org/tycho/[Eclipse Tycho] does.
+   
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker or the list of https://community.jboss.org/wiki/GSoC12Ideas#Category_Testing[Arquillian GSoC proposals].
 
