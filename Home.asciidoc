@@ -22,6 +22,9 @@ TIP: Not all the pages may be listed below. Click the link:wiki/_pages[Pages] ta
 * Community Member Spotlight (coming soon)
 * Workshop Report (coming soon)
 * What else do we want to consistently write about on the Arquillian blog?
+    ** Meeting Report/Summary?
+    ** Event Report?
+    ** Monthly activity report (New community members shout-outs)?
 
 === Test new frontiers
 
