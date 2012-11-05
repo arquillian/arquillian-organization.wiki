@@ -10,12 +10,12 @@ Feel free to add or modify the sections and information suggested in the templat
 
 There are several ways to use this template for a hack idea pitch.
 
-. Start with the hackerspace_idea_pitch.textile template. The template's technical documentation is located under the Writing a Hack Idea Pitch section of the link:http://github.com/arquillian/arquillian.github.com/blob/develop/README.textile[Arquillian website README]. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the link:http://github.com/arquillian/arquillian.github.com[Arquillian website].
+. Start with the link:https://github.com/arquillian/arquillian.github.com/blob/develop/_templates/hack_idea_post.textile[_templates/hack_idea_post.textile template]. The template's technical documentation is located under the Writing a Hack Idea Pitch section of the link:http://github.com/arquillian/arquillian.github.com/blob/develop/README.textile[Arquillian website README]. Write your post using http://redcloth.org/textile[textile] within the template and submit a pull request to the link:http://github.com/arquillian/arquillian.github.com[Arquillian website].
 . On your own blog, fill in the information for each section and publish the post. Then, on the Arquillian blog, write a brief paragraph introducing your idea, include the link to your original post, and submit a pull request to the Arquillian website.
 
 == Content template
 
-The hackerspace_idea_pitch.textile template is located in the Arquillian website repository.
+The link:https://github.com/arquillian/arquillian.github.com/blob/develop/_templates/hack_idea_post.textile[_templates/hack_idea_post.textile template] is located in the Arquillian website repository.
 
 === File header (i.e., front matter)
 
@@ -25,49 +25,46 @@ The title, author and tags of the post are located with the textile file's heade
 
 Include the name of the hack idea and, optionally, the event name, in the title. Hack ideas are often kicked off at a hackerspace, so you can frame the post around the event to gather initial interest.
 
-Example title:: Hack Idea: Run CoffeeScript tests using Drone
+_Example_
+
+title: "Hack Idea: Run CoffeeScript tests using Drone"
 
 ==== Author
 
 The author field should be your github username.
 
+_Example_
+
+author: graphitefriction
+
 ==== Tags
 
-Include tags hackerspace, concept.
+Include the tag "hack-idea".
 
-Example tags: [hackerspace, concept, drone, coffeescript]
+_Example_ 
+
+tags: [hackerspace, concept, drone, coffeescript]
 
 === File body
-
 The remainder of the blog post content is written beneath the file header.
 
-*First paragraph launches the idea*
+Start the post with your vision of how the future of testing would be if this idea were already complete. Include some information about where and when contributors can participate.
 
-This is where you propose your hackerspace idea in 2-4 sentences. This is *not* where you describe the history of testing, Java or other concepts related to your idea ;)
+Try to propose the goal/vision in 2-4 sentences. This is *not* where you describe the history of testing, Java or other concepts related to your idea ;)
 
 _Prompts_
 
-What is your idea? 
+What is the goal/result this hack idea would achieve? 
 
-How could this idea be accomplished? 
+==== h3. Introducing the candidate(s)
+This section is where you can provide background information about the idea's main components. State what the each candidate is and what each candidate does in a brief paragraph.
 
-*Second paragraph provides minimal background information about the idea's main components*
+*h4. What is technology1?*
 
-Brief background information about each project/key component necessary to the idea's development.
+*h4. What is technology2?*
 
-_Prompts using example_
-
-What is Drone? (1 sentence)
-
-What does Drone do? (Most important use case that would apply to idea, 1 sentence)
-
-What is CoffeeScript? (1 sentence)
-
-What does CoffeeScript do? (Most important use case that would apply to idea, 1 sentence)
-
-*Third paragraph tells us why the completion of this idea would help testers*
-
-In 2-3 sentences explain why you think this idea is worth exploring.
+==== h3. Integration (or Feature) benefits
+This section should explain how the completion of this idea would help testers*
 
 _Prompts using example_
 
@@ -77,7 +74,44 @@ Why would integrating CoffeeScript and Drone be awesome?
 
 How would the completion of this idea help developers and/or the testing community?
 
-*Fourth paragraph seeds idea's engineering considerations*
+==== h3. Hacking on the integration
+Introduce the event where this idea will be hacked on.
+
+*h4. When and where are we hacking?*
+
+This section lists hackerspace facts including location, date, time, social media or online channels, etc.
+
+* When:
+* Where:
+* Conference URL:
+* Hashtag: (example: #hackdevoxx)
+* Twitter: 
+* G+:
+* Lanyrd:
+* Event RSVP:
+* and more or less as applicable
+
+*h4. Who will be there hacking?P
+
+Tell us who you are, how you are involved in the event and how to find you on location and online (i.e. what's your handle on your social media venue of choice).
+
+*h4. What we want to achieve*
+
+This section defines the idea's scope and result.
+
+Some of the questions below may not be applicable to your idea. Or, like the engineering considerations section (below), you may want to ask these questions in the blog post and direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the scope and results.
+
+_Prompts_
+
+How will we know if the idea works? 
+
+Can we prepare or identify code or an example to test the idea? 
+
+*h4. Sample code to use for exploring the integration (or feature)*
+
+*h4. Prior work (if any)*
+
+*h4. Engineering challenges*
 
 Are there any architectural or technical questions that need to be answered to implement this idea? If so, it may get the hacking started faster if you pose some of those questions here and/or direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the considerations.
 
@@ -89,52 +123,18 @@ _Example_
 . Are we going to need cloud access to develop this idea? 
 . Do any Arquillian or Arquillian Extension APIs need to be used?
 
-*Fifth paragraph defines idea scope and results*
+==== h3. Resources
 
-Some of the questions below may not be applicable to your idea. Or, like the engineering considerations section, you may want to ask these questions in the blog post and direct the readers to a ticket/forum thread/wikipage/etc. where they can discuss the scope and results.
-
-_Prompts_
-
-How will we know if the idea works? 
-
-Can we prepare or identify code or an example to test the idea? 
-
-*Sixth paragraph introduces you to your readers*
-
-Tell us who you are, how you are involved in the event and how to find you in 2-3 sentences.
-
-_Prompts_
-
-Who are you?
-
-Will you be at the event and available to help with this idea?
-
-How should people get in touch with you before and during the event (i.e. what's your handle on your social media venue of choice)?
-
-*Bullet list of information and materials hackers should review prior to event*
-
-This list (think of it as a checklist an astronaut would run through before launching into orbit) should include links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc. participants should review prior to the event.
+Bullet list (think of it as a checklist an astronaut would run through before launching into orbit) should include links to relevant documentation, specifications, articles, blog posts, source code, forums, wikipages, etc. participants may want to review prior to the event.
 
 _Examples_
 
-. Review API and SPI information here
+. API and SPI information here
 . Download Arquillian and Coffeescript repositories here
 . Watch this wikipage/forum thread for updates and to discuss how to implement this idea prior to the event. Feel free to add suggestions and questions.
 
-*List of general hackerspace facts*
-
-* When:
-* Where:
-* Conference URL:
-* Hashtag: (example: #hackdevoxx)
-* Twitter: 
-* G+:
-* Lanyrd:
-* Event RSVP:
-
 == Hack idea pitch post example
-
-Coming soon.
+This post uses the template to introduce a Hack idea: link:http://arquillian.org/blog/2012/11/05/hack_idea_integrate_thucydides_and_arquillian/[Hack Idea: Fully Automate ATDD by Integrating Thucydides with Arquillian]
 
 == Next steps
 
