@@ -1,15 +1,16 @@
 This page is a list of hack ideas for Arquillian that might be good candidates to pursue during a hackfest.
 
+* http://arquillian.org/blog/2012/11/05/hack_idea_integrate_thucydides_and_arquillian[Thucydides integration with Arquillian Core and Arquillian Drone]
 * Remaining tasks for https://github.com/jmnarloch/arquillian-extension-guice[Arquillian Guice integration]
 * GWT testing (https://community.jboss.org/message/757379[prototype / discussion])
 * Declarative REST testing (https://github.com/arquillian/arquillian-extension-rest[prototype available])
 * https://community.jboss.org/thread/199115[Rule-based test filtering]
 * Arquillian Drone + http://fitnesse.org/[FitNesse] (http://iapazmino.me/2012/09/30/the-many-tools-for-testing/[Proposal])
 * Arquillian Drone + https://github.com/FluentLenium/FluentLenium[FluentLenium]
-* Arquillian Drone + http://thucydides.info[Thucydides]
 * Arquillian Persistence + https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
 * Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
+* Forge multi-vendor container plugin based on Arquillian containers
 * Arquillian for Eclipse Plugins - is it even useful/possible ?
 +
 Can Arquillian provide for a nicer/simpler testsetup than maven surefire/PDE test runs do ?
