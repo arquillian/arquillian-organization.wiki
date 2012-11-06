@@ -10,6 +10,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Arquillian Persistence + https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
 * Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
+* Extension that uses project artifact as the deployment (see https://issues.jboss.org/browse/ARQ-74[ARQ-74])
 * Forge multi-vendor container plugin based on Arquillian containers
 * Arquillian for Eclipse Plugins - is it even useful/possible ?
 +
