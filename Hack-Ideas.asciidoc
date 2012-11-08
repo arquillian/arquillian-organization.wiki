@@ -11,6 +11,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 ** Integration with https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
 ** Data providers inspired by http://testng.org/doc/documentation-main.html#parameters-dataproviders[TestNG mechanism]
 ** Forge plugin for APE (adding required deps, creating sample test with data set) [or extension to the current one]
+* Arquillian Drone + http://code.google.com/p/robotium/[Robotium] (https://community.jboss.org/wiki/GSoC12Ideas#Integrate_Robotium_into_Arquillian_Drone_and_Android_extensions_for_complete_automated_application_testing_on_Android[proposal])
 * Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
 * Extension that uses project artifact as the deployment (see https://issues.jboss.org/browse/ARQ-74[ARQ-74])
