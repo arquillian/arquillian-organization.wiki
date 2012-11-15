@@ -6,7 +6,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Declarative REST testing (https://github.com/arquillian/arquillian-extension-rest[prototype available])
 * https://community.jboss.org/thread/199115[Rule-based test filtering]
 * Arquillian Drone + http://fitnesse.org/[FitNesse] (http://iapazmino.me/2012/09/30/the-many-tools-for-testing/[Proposal])
-* Arquillian Drone + https://github.com/FluentLenium/FluentLenium[FluentLenium]
+* Arquillian Drone + https://github.com/FluentLenium/FluentLenium[FluentLenium] (https://github.com/papousek/arquillian-extension-fluentlenium[prototype])
 * Arquillian Persistence
 ** Integration with https://github.com/lordofthejars/nosql-unit[NoSQLUnit]
 ** Data providers inspired by http://testng.org/doc/documentation-main.html#parameters-dataproviders[TestNG mechanism]
