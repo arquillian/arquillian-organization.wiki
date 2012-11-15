@@ -16,6 +16,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
 * Extension that uses project artifact as the deployment (see https://issues.jboss.org/browse/ARQ-74[ARQ-74])
 * Forge multi-vendor container plugin based on Arquillian containers
+* Arquillian mail testing support, perhaps integrating Dumpster
 * Arquillian for Eclipse Plugins - is it even useful/possible ?
 +
 Can Arquillian provide for a nicer/simpler testsetup than maven surefire/PDE test runs do ?
