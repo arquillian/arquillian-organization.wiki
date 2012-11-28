@@ -1,3 +1,5 @@
+*Work in progress*
+
 This wiki attempts to describe how we can document the different modules. What information to put where and how arquillian.org can aggregate the data.
 
 * module github code repository:
@@ -20,10 +22,10 @@ The wiki should contain only usage information not provided by automation.
 
 * module github code repository automated:
 
- ** git repository - location, history, contributors, versions
- ** pom.xml - group / artifact
- ** test run debug output - spi events and integration's
- ** LoadableExtension - provided services
- ** Container|ExtensionConfiguration - read javadoc
+  * git repository - location, history, contributors, versions
+  * pom.xml - group / artifact
+  * test run debug output - spi events and integration's
+  * LoadableExtension - provided services
+  * Container|ExtensionConfiguration - read javadoc
 
 
