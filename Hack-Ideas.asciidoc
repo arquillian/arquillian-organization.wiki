@@ -32,6 +32,7 @@ General idea would be to have a button from IDE where you can share a specific T
 +
 Eclipse Mylyn provide a Arc for interacting and connecting to services and could be reused for the custom service communication and jira/bugzilla. Mylyn base is included in Eclipse EE download.
 
+* Arquillian as a Container Controller for Build Systems (https://community.jboss.org/thread/213638[prototype / discussion])
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker or the list of https://community.jboss.org/wiki/GSoC12Ideas#Category_Testing[Arquillian GSoC proposals].
 
