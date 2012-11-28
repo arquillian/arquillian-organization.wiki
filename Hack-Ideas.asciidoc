@@ -16,7 +16,7 @@ This page is a list of hack ideas for Arquillian that might be good candidates t
 * Arquillian support for http://androidtransfuse.org/[Android Transfuse] (https://community.jboss.org/thread/212268[proposal]) (also see https://github.com/johncarl81/transfuse/blob/master/transfuse/src/test/java/org/androidtransfuse/TransfuseTestInjector.java[TransfuseTestInjector]) 
 * Improvements to https://github.com/forge/plugin-arquillian[Arquillian Forge Plugin] and https://github.com/mojavelinux/forge-plugin-arquillian-extensions[Arquillian Extension Forge Plugin]
 * Extension that uses project artifact as the deployment (see https://issues.jboss.org/browse/ARQ-74[ARQ-74])
-* Multi-vendor container plugin to handle life cycle and deployments based on Arquillian containers
+* Multi-vendor container plugin to handle life cycle and deployments based on Arquillian containers (https://community.jboss.org/thread/213638[prototype / discussion])
 ** in JBoss Forge
 ** in Gradle (https://github.com/aslakknutsen/arquillian-gradle-plugin[prototype])
 * Arquillian mail testing support, perhaps integrating Dumpster
@@ -31,8 +31,6 @@ Deployments should be able to declare eclipse target platforms and p2 installabl
 General idea would be to have a button from IDE where you can share a specific TestCase with some remote 'service'. Possible services could be; Arquillian Issues Tracker, QE Department, Arquillian TestCase Showoff. The plugin should be able to replicate the single TestCase setup as is on the client by reading the Deployment definition + configuration / pom data. The collected data should be packaged up and sent to the 'Service'. The ultimate point would be for someone to be able to fetch a package from the 'service' to explore and run the TestCase locally.
 +
 Eclipse Mylyn provide a Arc for interacting and connecting to services and could be reused for the custom service communication and jira/bugzilla. Mylyn base is included in Eclipse EE download.
-
-* Arquillian as a Container Controller for Build Systems (https://community.jboss.org/thread/213638[prototype / discussion])
 
 You can also browse the list of https://issues.jboss.org/secure/IssueNavigator.jspa?mode=hide&requestId=12317117[Arquillian starter issues] in the issue tracker or the list of https://community.jboss.org/wiki/GSoC12Ideas#Category_Testing[Arquillian GSoC proposals].
 
