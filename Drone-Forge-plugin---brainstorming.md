@@ -47,7 +47,7 @@
   * the version of selenium-server can be retrieved from CLASS_PATH or from pom.xml
   * setup logging levels
   * starts it
-  * go for now with putting together a guide how to do this, which can be added to docs
+  * **go for now with putting together a guide how to do this, which can be added to docs, then incorporate to plugin**
 * exporting of the deployment -  try it, see whether it is doing by maven or shrikwrap API
 see whether it can work with arquillian-maven plugin (Davide D‘Alto)
 
