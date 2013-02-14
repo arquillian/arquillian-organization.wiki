@@ -24,6 +24,10 @@ Active Hacks:: TBD
 
 Hackfest information and some hack ideas.
 
+*Post 2* Title TBD
+
+Hackfest summary. What was done, who was involved. Remember to take pictures. 
+
 == Purpose
 
 The main idea of Hackergarten (German for "hacker garden" or hackfest) is to give attendees the opportunity to sit shoulder-to-shoulder with project team members and peers to work on a coding idea (i.e., hack). That idea may be one of their choosing or selected from a list of prepared ideas.
