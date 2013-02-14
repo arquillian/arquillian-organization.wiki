@@ -1,0 +1,39 @@
+Arquillian is participating in the http://lanyrd.com/2013/hackdevconf/[DevConf 2013 Hackefest] organized by http://lukas.fryc.eu/[Lukas Fryc].
+
+link:Arquillian-Hackerspace[< Return to Arquillian Hackerspace]
+
+== Event details
+
+Date:: 
+  Saturday, February 23:: 12:30 - 18:30 CET
+  Sunday, February 24:: 09:00 - 18:30 CET
+  Monday, February 25:: 09:00 - 17:00 CET
+Price:: Free! The conference has always been with no admission!
+Venue:: meeting room B431 (pavilion B, 4th floor)
+DevConf Official Hackerfest Page:: http://lukas.fryc.eu/blog/2013/02/jhackfest.html
+Hackergarten Page on Lanyrd:: http://lanyrd.com/2013/hackdevconf/
+Hackergarten Leader:: http://lukas.fryc.eu/[Lukas Fryc]
+Arquillian Mentors:: http://github.com/aslakknutsen[Aslak Knutsen], http://github.com/mojavelinux[Dan Allen], https://github.com/kpiwko[Karel Piwko], https://github.com/lfryc[Lukas Fryc]
+Active Hacks:: TBD
+
+== Room Logistics and Infrastructure
+
+== Arquillian Hackergarten Blog Posts
+
+== Purpose
+
+The main idea of Hackergarten (German for "hacker garden" or hackfest) is to give attendees the opportunity to sit shoulder-to-shoulder with project team members and peers to work on a coding idea (i.e., hack). That idea may be one of their choosing or selected from a list of prepared ideas.
+
+In general, the focus of the event should be on piquing the participants' interest in a technology and, if things go well, helping them feel that they contributed in some way or formed a connection to the project.
+
+== How does it work? *DRAFT*
+
+For the sake of efficiency and peer learning, participants will partner into small groups to work on one of the ideas. The groups will be spread across the two rooms. Mentors can float between the groups to answer questions or help code. At the end of the day, each group will give a brief overview of the idea, what they learned and where to take the idea from there (if they wish to pursue it).
+
+== What's a hack?
+
+A hack, or idea, may be a new feature for the core of the project, an extension or a new integration. To introduce a business incubator spirit to the event, the idea could be an new application that makes use of the technology.
+
+Working on a business idea may fit best for projects like Drools Planner. For other projects, like Arquillian and Forge, working on an extension is likely the most attractive hack. For Ceylon, giving people a chance to migrate some code previously written in Java might work best, giving them a feel for the language constructs. We recommend choosing the style that you think fits best with your project.
+
+See the list of hack ideas for Arquillian (TODO)
