@@ -20,6 +20,10 @@ Active Hacks:: TBD
 
 == Arquillian Hackergarten Blog Posts
 
+*Post 1* Hackfest: DevConf, Czech Republic, Brno
+
+Hackfest information and some hack ideas.
+
 == Purpose
 
 The main idea of Hackergarten (German for "hacker garden" or hackfest) is to give attendees the opportunity to sit shoulder-to-shoulder with project team members and peers to work on a coding idea (i.e., hack). That idea may be one of their choosing or selected from a list of prepared ideas.
