@@ -26,7 +26,7 @@
 * Boot up modular environment (perhaps jboss-modules)
 * Potential issue: Using, for instance, jboss-modules to boot our environment, which then in turn boots up jboss-modules again to run AS7/EAP6.  Technically supported says DML, but untested/not tried yet.
 
-=== Decoupled Event Model
+=== Improve Application Developer Testing / Decoupled Event Model
 
 ==== Reasoning
 * Most-requested feature: running N test classes per @Deployment
@@ -52,8 +52,7 @@ Handler.observe(BeforeClass, Context) {
 New API to give user control over lifecycles / deployments
 
 
-=== Improve Application Developer Testing
-Support for Polyglot (Both JVM and Native)
+=== Support for Polyglot (Both JVM and Native)
 
 ==== Reasoning
 * TorqueBox-motivated
@@ -87,7 +86,7 @@ Strategy of Polyglot JBoss is to meet the workflow of disparate communities and 
 ==== Phased Approach
 * Target JVM-based languages first
 * Redefine how Arquillian discovers metadata, decouple the annotation scanners from the metadata repository, create an object model for metadata
-* Karel is mentoring Android APK integration in Brno, "prototype":https://community.jboss.org/thread/217460? on GitHub. Should be completed by May 2013.
-* Arquillian iOS integration can be handled with Appium:http://appium.io/
+* Karel is mentoring Android APK integration in Brno, https://community.jboss.org/thread/217460[prototype] on GitHub. Should be completed by May 2013.
+* Arquillian iOS integration can be handled with http://appium.io/[Appium]
 * Roboletric is helpful?  An integration point?  Something to wrap or expose? 
-* Brazenhead might be helpful https://github.com/leandog/brazenhead
+* https://github.com/leandog/brazenhead[Brazenhead] might be helpful
