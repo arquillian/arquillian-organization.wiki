@@ -1,0 +1,93 @@
+== 2.0 -> beyond
+
+=== Client Modularity
+
+==== Reasoning
+* Reduce client CP, limit to the bare minimum required to be seen by users:
+** JUnit
+** Container Extension API
+** (Drone API / Persistence API) (Optional)
+
+* Makes very clear what the user should have visible from an API perspective
+* Remove the impl versions and artifacts from the concern of the client entirely
+* Runtime discovery of the container modules and adaptors plus transitive dependencies
+* Allows to boot up N containers in the same environment / JVM
+* Allow re-execution of the test suite over N containers
+* Paves the way for easier access to embedded containers without leakage problems
+* Easier access to non-Maven environments (ie. Ant)
+* Can distribute as a complete package without depending upon Maven
+
+==== Issues / Gap Analysis
+* Current API does not align 1:1 with the impl, needs extra metadata to define what backend to be using
+* Must figure out how to define implementations and exports in a sensible manner
+* Must define which 3rd-party APIs we allow to leak through on a case-by-case basis.
+
+==== Approach
+* Boot up modular environment (perhaps jboss-modules)
+* Potential issue: Using, for instance, jboss-modules to boot our environment, which then in turn boots up jboss-modules again to run AS7/EAP6.  Technically supported says DML, but untested/not tried yet.
+
+=== Decoupled Event Model
+
+==== Reasoning
+* Most-requested feature: running N test classes per @Deployment
+* Some test cases have NO @Deployment
+* Issues - Gap Analysis
+
+==== Approach
+
+Proposal
+----
+Events
+	Before/After Suite
+	Before/After Class
+	Before/After Test
+
+Handlers
+	fire(Event, Context) // interceptor chain
+
+Handler.observe(BeforeClass, Context) {
+	context.fire(StartContainer).proceed() }
+
+----
+New API to give user control over lifecycles / deployments
+
+
+=== Improve Application Developer Testing
+Support for Polyglot (Both JVM and Native)
+
+==== Reasoning
+* TorqueBox-motivated
+** Ruby has no annotations, but from a language-level dealing with Arquillian becomes cumbersome
+
+* Mobile
+** JavaScript may not be using the notion of Deployments for testing
+** A JS developer will not want to use Java in order to test
+
+Strategy of Polyglot JBoss is to meet the workflow of disparate communities and give them enterprise support that works with their existing setups
+
+==== Issues / Gap Analysis
+* Finding qualified resources, community cultivation in areas we don’t have a strong foothold; abuse the * * * AeroGear team for assistance.
+* Greenfield feature, each native implementation is by definition a fork
+
+==== Approach
+* Client-side runtime choice, JVM test execution via arquillian-server-daemon (Hybrid)
+* Porting of Arquillian Core into various languages (Native)
+* Languages
+** Clojure
+** Ruby
+** Groovy
+** JS / Nashorn / dynjs
+** Scala
+** Ceylon
+** .Net / C#
+** PHP
+** Objective-C / iOS
+** Python
+
+==== Phased Approach
+* Target JVM-based languages first
+* Redefine how Arquillian discovers metadata, decouple the annotation scanners from the metadata repository, create an object model for metadata
+* Karel is mentoring Android APK integration in Brno, "prototype":https://community.jboss.org/thread/217460? on GitHub. Should be completed by May 2013.
+* Arquillian iOS integration can be handled with Appium:http://appium.io/
+* Roboletric is helpful?  An integration point?  Something to wrap or expose? 
+* Brazenhead might be helpful https://github.com/leandog/brazenhead
