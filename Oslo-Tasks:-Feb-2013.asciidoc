@@ -1,4 +1,4 @@
-+[&#10004;]+ E-mail Kevin Fenzi about HyperKitty
++[&#10004;]+ E-mail Kevin Fenzi about an instance of HyperKitty for Arquillian
 
 +[ ]+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
 
