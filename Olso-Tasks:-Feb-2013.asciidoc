@@ -1,0 +1,15 @@
++[&#10004;]+ E-mail Tim about dinner
+
++[&#10004;]+ E-mail Kevin Fenzi about HyperKitty
+
++[ ]+ Design source code include macro
+
++[ ]+ AsciiDoc newbies guide
+
++[ ]+ Awestruct project guide
+
++[ ]+ Integrate AsciiDoc header into Awestruct HEAD
+
++[ ]+ Setup Awestruct build for Asciidoctor site
+
++[ ]+ Release Awestruct
