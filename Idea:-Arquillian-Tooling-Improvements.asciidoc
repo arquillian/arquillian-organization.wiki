@@ -1,0 +1,54 @@
+== Test types
+
+* micro-deployments (in-container testing)
+* functional tests (black box testing)
+** integration tests (Warp-based; gray box testing)
+
+== Scaffolding
+
+* tests generation
+** micro-deployment - scaffolding from entities
+** it’s not clever
+*** doesn’t include all the dependencies (classes)
+*** doesn’t add resources
+** static functional test  + test setup (arq.xml, pom.xml, …)
+** functional test scaffold tests from entities
+*** covering metawidget generated UI
+** page fragments (advanced)
+*** GSoC idea
+*** naming conventions: component -> fragment
+
+== Helpers for Development
+* ShrinkWrap references classpath resources
+** in the master
+* export @Deployment
+** on the list
+* validation of Warp inspections
+
+== Extension Support
+
+* Drone (functional testing)
+** start Selenium Server (standalone JAR)
+*** Eclipse
+**** Container Adapter for Selenium Server
+**** Runtime Detection
+**** needs to be specific version to current project
+**** tooling detects running container
+*** Forge
+**** $ drone start
+**** $ drone stop
+**** similar: AS7 plugin - set jbossHome
+**** possible solution:
+***** analyze pom.xml
+***** resolve selenium-server-standalone.jar of given version from Maven
+***** Drone parses arquillian.xml
+** switching browser profiles
+*** use maven profiles
+*** Run as Arquillian Test >... Firefox
+**** deploys to running container
+
+== Where is border between Tools/Forge
+
+* simple stuff to Forge
+* Tooling
+** menus, buttons
