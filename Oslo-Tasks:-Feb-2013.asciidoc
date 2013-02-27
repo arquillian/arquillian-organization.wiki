@@ -2,6 +2,8 @@
 
 +[&#10004;]+ E-mail Kevin Fenzi about HyperKitty
 
++[ ]+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
+
 +[ ]+ Design source code include macro
 
 +[ ]+ AsciiDoc newbies guide
@@ -13,3 +15,5 @@
 +[ ]+ Setup Awestruct build for Asciidoctor site
 
 +[ ]+ Release Awestruct
+
++[ ]+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
