@@ -1,5 +1,3 @@
-+[&#10004;]+ E-mail Tim about dinner
-
 +[&#10004;]+ E-mail Kevin Fenzi about HyperKitty
 
 +[ ]+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
