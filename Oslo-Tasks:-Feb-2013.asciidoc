@@ -12,6 +12,6 @@
 
 +[ ]+ Setup Awestruct build for Asciidoctor site
 
-+[ ]+ Release Awestruct
++[ ]+ Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
 
 +[ ]+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
