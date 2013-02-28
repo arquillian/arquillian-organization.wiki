@@ -5,6 +5,8 @@
 
 +{done}+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
 
++{todo}+ E-mail Fedora Infrastructure list about an instance of HyperKitty for Arquillian
+
 +{todo}+ Design source code include macro
 
 +{todo}+ AsciiDoc newbies guide
