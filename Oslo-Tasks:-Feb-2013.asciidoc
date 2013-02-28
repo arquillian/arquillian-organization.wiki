@@ -20,3 +20,5 @@
 +{todo}+ Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
 
 +{todo}+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
+
++{todo}+ Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
