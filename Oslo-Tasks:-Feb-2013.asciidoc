@@ -13,7 +13,7 @@
 
 +{todo}+ Awestruct project guide
 
-+{todo}+ Integrate AsciiDoc header into Awestruct HEAD
++{todo}+ Integrate AsciiDoc header into Awestruct HEAD (see https://github.com/mojavelinux/awestruct/commit/a4da97ca4b1a66eb59a2491ee21136efd6ecbc02[asciidoc-front-matter])
 
 +{todo}+ Setup Awestruct build for Asciidoctor site
 
