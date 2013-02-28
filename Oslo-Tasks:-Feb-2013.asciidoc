@@ -1,17 +1,20 @@
-+[&#10004;]+ E-mail Kevin Fenzi about an instance of HyperKitty for Arquillian
+:todo: [ ]
+:done: [&#10004;]
 
-+[ ]+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
++{done}+ E-mail Kevin Fenzi about an instance of HyperKitty for Arquillian
 
-+[ ]+ Design source code include macro
++{done}+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
 
-+[ ]+ AsciiDoc newbies guide
++{todo}+ Design source code include macro
 
-+[ ]+ Awestruct project guide
++{todo}+ AsciiDoc newbies guide
 
-+[ ]+ Integrate AsciiDoc header into Awestruct HEAD
++{todo}+ Awestruct project guide
 
-+[ ]+ Setup Awestruct build for Asciidoctor site
++{todo}+ Integrate AsciiDoc header into Awestruct HEAD
 
-+[ ]+ Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
++{todo}+ Setup Awestruct build for Asciidoctor site
 
-+[ ]+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
++{todo}+ Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
+
++{todo}+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
