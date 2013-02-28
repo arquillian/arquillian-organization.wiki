@@ -24,3 +24,5 @@
 +{todo}+ Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
 
 +{todo}+ Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
+
++{todo}+ Update Asciidoctor RPM for 0.1.1
