@@ -22,3 +22,5 @@
 +{todo}+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
 
 +{todo}+ Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
+
++{todo}+ Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
