@@ -5,7 +5,7 @@
 
 +{done}+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
 
-+{todo}+ E-mail Fedora Infrastructure list about an instance of HyperKitty for Arquillian
++{done}+ E-mail Fedora Infrastructure list about an instance of HyperKitty for Arquillian (see http://lists.fedoraproject.org/pipermail/infrastructure/2013-March/012628.html[message])
 
 +{todo}+ Design source code include macro
 
