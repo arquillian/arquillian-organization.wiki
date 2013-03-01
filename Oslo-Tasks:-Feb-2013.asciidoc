@@ -23,6 +23,12 @@
 
 +{todo}+ Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
 
+* refine script to generate pot file from AsciiDoc file
+** make changes necessary in Asciidoctor to support this
+* refine script to read po file after parsing and before rendering AsciiDoc
+* generate migration script to go from translated textile to po files for AsciiDoc
+* refine script to update po files w/ changes in reference pot file
+
 +{todo}+ Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
 
 +{todo}+ Update Asciidoctor RPM for 0.1.1
