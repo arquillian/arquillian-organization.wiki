@@ -1,29 +1,29 @@
-:todo: [ ]
-:done: [&#10004;]
+:o: pass:normal[+[{nbsp}]+]
+:c: pass:normal[+[&#10004;]+]
 
-+{done}+ E-mail Kevin Fenzi about an instance of HyperKitty for Arquillian
+{c} E-mail Kevin Fenzi about an instance of HyperKitty for Arquillian
 
-+{done}+ E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
+{c} E-mail Aurélien Bompard about getting HyperKitty setup for Hacking
 
-+{done}+ E-mail Fedora Infrastructure list about an instance of HyperKitty for Arquillian (see http://lists.fedoraproject.org/pipermail/infrastructure/2013-March/012628.html[message])
+{c} E-mail Fedora Infrastructure list about an instance of HyperKitty for Arquillian (see http://lists.fedoraproject.org/pipermail/infrastructure/2013-March/012628.html[message])
 
-+{todo}+ Design https://github.com/asciidoctor/asciidoctor/issues/89[source code include macro]
+{o} Design https://github.com/asciidoctor/asciidoctor/issues/89[source code include macro]
 
-+{todo}+ Design code snippet macro (and do pull request)
+{o} Design code snippet macro (and do pull request)
 
-+{todo}+ AsciiDoc newbies guide
+{o} AsciiDoc newbies guide
 
-+{todo}+ Awestruct project guide
+{o} Awestruct project guide
 
-+{todo}+ Integrate AsciiDoc header into Awestruct HEAD (see https://github.com/mojavelinux/awestruct/commit/a4da97ca4b1a66eb59a2491ee21136efd6ecbc02[asciidoc-front-matter] branch and https://github.com/asciidoctor/asciidoctor/blob/master/test/document_test.rb#L395[parse_header_only] test case)
+{o} Integrate AsciiDoc header into Awestruct HEAD (see https://github.com/mojavelinux/awestruct/commit/a4da97ca4b1a66eb59a2491ee21136efd6ecbc02[asciidoc-front-matter] branch and https://github.com/asciidoctor/asciidoctor/blob/master/test/document_test.rb#L395[parse_header_only] test case)
 
-+{todo}+ Setup Awestruct build for Asciidoctor site
+{o} Setup Awestruct build for Asciidoctor site
 
-+{todo}+ Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
+{o} Release Awestruct https://github.com/awestruct/awestruct/issues?milestone=6&state=open[Milestone 0.5.0 open tasks]
 
-+{todo}+ Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
+{o} Find overall structure for docs (readme vs ref doc vs guides) https://github.com/arquillian/arquillian-organization/wiki/Doc:-Modules[Doc-Modules Wiki]
 
-+{todo}+ Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
+{o} Explore i18n processing (create po files) in Asciidoctor (see https://github.com/neo4j/doctools[Neo4j doctools])
 
 * refine script to generate pot file from AsciiDoc file
 ** make changes necessary in Asciidoctor to support this
@@ -31,10 +31,10 @@
 * generate migration script to go from translated textile to po files for AsciiDoc
 * refine script to update po files w/ changes in reference pot file
 
-+{todo}+ Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
+{o} Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
 
-+{todo}+ Add instructions on asciidoctor-backends for what is there, how to use
+{o} Add instructions on asciidoctor-backends for what is there, how to use
 
-+{done}+ Update Asciidoctor RPM for 0.1.1
+{c} Update Asciidoctor RPM for 0.1.1
 
-+{todo}+ Merge deckjs backend into asciidoctor-backends
+{o} Merge deckjs backend into asciidoctor-backends
