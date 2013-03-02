@@ -33,4 +33,4 @@
 
 +{todo}+ Blog about how to automatically deploy Awestruct site to GitHub Pages using Travis CI
 
-+{todo}+ Update Asciidoctor RPM for 0.1.1
++{done}+ Update Asciidoctor RPM for 0.1.1
