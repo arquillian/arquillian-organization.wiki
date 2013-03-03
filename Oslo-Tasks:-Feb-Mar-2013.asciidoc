@@ -38,3 +38,5 @@
 {c} Update Asciidoctor RPM for 0.1.1
 
 {c} Merge deckjs backend into asciidoctor-backends
+
+{o} Register #arquillian IRC channel w/ Freenode, add operators, set welcome msg
