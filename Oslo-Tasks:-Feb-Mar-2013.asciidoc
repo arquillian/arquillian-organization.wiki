@@ -15,8 +15,6 @@
 
 {o} Awestruct project guide
 
-* What's wanted here? Is there something I can help out with here? (LightGuard)
-
 {o} Integrate AsciiDoc header into Awestruct HEAD (see https://github.com/mojavelinux/awestruct/commit/a4da97ca4b1a66eb59a2491ee21136efd6ecbc02[asciidoc-front-matter] branch and https://github.com/asciidoctor/asciidoctor/blob/master/test/document_test.rb#L395[parse_header_only] test case)
 
 {o} Setup Awestruct build for Asciidoctor site
@@ -40,5 +38,3 @@
 {c} Update Asciidoctor RPM for 0.1.1
 
 {c} Merge deckjs backend into asciidoctor-backends
-
-{o} Register #arquillian IRC channel w/ Freenode, add operators, set welcome msg
