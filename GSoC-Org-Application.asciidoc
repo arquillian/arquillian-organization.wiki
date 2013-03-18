@@ -8,6 +8,14 @@ Application deadline:: March 29, 2013
 FAQ (good stuff in here about mentoring organizations):: https://google-melange.appspot.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page
 GSoC calendar:: http://www.google-melange.com/gsoc/events/google/gsoc2013
 
+== Organization information
+
+Organization id:: arquillian
+
+Organization name:: Arquillian
+
+Organization home page url:: http://arquillian.org
+
 == Questionnaire
 
 _Feel free to fill in answers to the questions below._
