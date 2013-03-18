@@ -5,6 +5,7 @@ This page will be used to prepare the application for Arquillian to become a par
 Call for applications:: http://google-opensource.blogspot.com/2013/03/mentoring-organization-applications-now.html
 Application website:: http://www.google-melange.com
 Application deadline:: March 29, 2013
+FAQ (good stuff in here about mentoring organizations):: https://google-melange.appspot.com/gsoc/document/show/gsoc_program/google/gsoc2013/help_page
 GSoC calendar:: http://www.google-melange.com/gsoc/events/google/gsoc2013
 
 == Questionnaire
