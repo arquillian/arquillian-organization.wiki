@@ -1,0 +1,73 @@
+This page will be used to prepare the application for Arquillian to become a participating organization in GSoC 2013.
+
+== Details and dates
+
+Call for applications:: http://google-opensource.blogspot.com/2013/03/mentoring-organization-applications-now.html
+Application website:: http://www.google-melange.com
+Application deadline:: March 29, 2013
+GSoC calendar:: http://www.google-melange.com/gsoc/events/google/gsoc2013
+
+== Questionnaire
+
+_Feel free to fill in answers to the questions below._
+
+Who will be the organization's administrator?::
+Dan Allen (proposed)
+
+Describe your organization::
+...
+
+Why is your organization applying to participate in Google Summer of Code 2013?::
+...
+
+What do you hope to gain by participating?::
+...
+
+Has your organization participated in past Google Summer of Codes? (yes/no)::
+...
+
+If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.::
+...
+
+If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?::
+Arquillian has participated under the umbrella of another organization (JBoss), but has never applied directly to be a participating organization.
+
+What Open Source Initiative approved license(s) does your project use?::
+Apache License, Version 2.0 (ASLv2)
+
+What is the URL for your Ideas list? _This is the most important part of your proposal._::
+https://github.com/arquillian/arquillian-organization/wiki/Hack-Ideas
++
+NOTE: We need to make this a stable URL since we are planning on moving the wiki.
+
+What is the main development mailing list for your organization?::
+https://community.jboss.org/en/arquillian/dev?view=discussions
++
+NOTE: Update this once we switch from forums to a mailinglist
+
+What is the main IRC channel for your organization?::
+#arquillian on FreeNode IRC
+
+Who will be your backup organization administrator?::
+Sarah White (proposed)
+
+What criteria did you use to select the mentors? Please be as specific as possible.::
+...
+
+What is your plan for dealing with disappearing students? Please be as specific as possible.::
+...
+
+What is your plan for dealing with disappearing mentors? Please be as specific as possible.::
+...
+
+What steps will you take to encourage students to interact with your project's community before, during and after the program?::
+...
+
+Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.::
+...
+
+Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.::
+...
+
+What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?::
+...
