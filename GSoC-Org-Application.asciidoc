@@ -24,7 +24,7 @@ Who will be the organization's administrator?::
 Dan Allen (proposed)
 
 Describe your organization::
-...
+Arquillian is an innovative and highly extensible testing platform (not only for the JVM) that enables developers to easily create automated integration, functional and acceptance tests.
 
 Why is your organization applying to participate in Google Summer of Code 2013?::
 ...
@@ -33,10 +33,10 @@ What do you hope to gain by participating?::
 ...
 
 Has your organization participated in past Google Summer of Codes? (yes/no)::
-...
+Partially, see bellow.
 
 If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.::
-...
+We got 2 students accepted under the umbrella of JBoss organization (Arquillian was most successful of organization's sub-projects). One student was highly successful and he is essential member of the project, reaching out of original scope of the GSoC project. Second student has failed to deliver more than just code contributions and right after the end of the project, he disappeared.
 
 If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?::
 Arquillian has participated under the umbrella of another organization (JBoss), but has never applied directly to be a participating organization.
@@ -61,7 +61,7 @@ Who will be your backup organization administrator?::
 Sarah White (proposed)
 
 What criteria did you use to select the mentors? Please be as specific as possible.::
-...
+Every core contributor of the project has a chance to be a mentor in case he is interested in leading student's projects.
 
 What is your plan for dealing with disappearing students? Please be as specific as possible.::
 ...
