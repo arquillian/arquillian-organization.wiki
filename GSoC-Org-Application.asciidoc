@@ -24,13 +24,16 @@ Who will be the organization's administrator?::
 Dan Allen (proposed)
 
 Describe your organization::
-Arquillian is an open source, innovative and highly extensible testing platform for the JVM, and beyond, that enables developers to easily create automated integration, functional and acceptance tests.
+Arquillian is an open source, innovative and highly extensible testing platform for the JVM, and beyond. It hands the plumbing and integration so developers can focus on creating automated integration, functional and acceptance tests easily.
++
 The Arquillian architecture encourages reuse of existing libraries, frameworks, servers and methodologies in an effort to foster a unified testing ecosystem and improve the overall quality of software, especially in open source.
-The Arquillian community consists of more that 100 activate contributors that represent many organizations and countries, and continues to grow through programs such as GSoC.
++
+The Arquillian community consists of more than 100 activate contributors spanning many organizations and countries. The project continues to grow through programs such as GSoC.
 
 Why is your organization applying to participate in Google Summer of Code 2013?::
 We love new ideas and innovation and we love helping new contributors become successful by sharing those ideas and collaborating in the Arquillian community.
 GSoC is an excellent program for giving students the opportunity to discover their own potential and the significant impact it can have on a growing community.
++
 We mentored two students in the program last year and saw them mature from newcomers to vital contributors to the project.
 By transitioning to a participating organization, we hope to be able to open up that opportunity to even more students.
 
@@ -44,20 +47,20 @@ Yes, as a member of the JBoss organization.
 If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.::
 The Arquillian project participated in 2012 as mentors within the JBoss organization.
 This year we intend to graduate to a top-level participating organization, invigorated by the success receiving proposals and mentoring two wildly successful students.
-
++
 Although we had 6 very strong student applications last year, out of fairness to the other participating projects in the JBoss organization, we were limited to only 2 of the 8 slots reserved.
 Both students completed their projects without any issues.
-
++
 Although one of the students drifted away from the project after the summer, we're thrilled to share the the other student, Jakub Narloch, has become a leading member of the project.
 In fact, I'm confident he's one of the more successful students in the history of GSoC.
-
++
 Jakub approached the Arquillian project with tremendous enthusiasm and a well-written proposal.
 He was so eager, in fact, that the code samples in his proposal were evolving into a working prototype as we discussed it with him.
 Within 24 hours of coding beginning, he managed to make an alpha release of the his module, from which the community could immediately start using.
 By the end of the summer, that module had matured into several components that went well beyond the original proposal, which he released as a final beta.
 A few weeks later, now a full member of the Arquillian project, he made the first stable release.
 At the beginning of the year, Jakub was named the lead developer on that software module and is already working on several others.
-
++
 We were inspired by Jakub's story and we want that story to be repeated within our project many more times.
 
 If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?::
@@ -74,8 +77,6 @@ NOTE: We need to make this a stable URL since we are planning on moving the wiki
 
 What is the main development mailing list for your organization?::
 https://community.jboss.org/en/arquillian/dev?view=discussions
-+
-NOTE: Update this once we switch from forums to a mailinglist
 
 What is the main IRC channel for your organization?::
 #arquillian on FreeNode IRC
@@ -90,20 +91,23 @@ What is your plan for dealing with disappearing students? Please be as specific 
 The members of our community share a very strong bond.
 We often meet with each other face-to-face whenever we need to reinforce that bond.
 We plan to use this technique to help reinvigorate students which may be struggling, losing interest or getting out of touch.
++
 As a first measure, we will attempt to meet them face-to-face on Google Hangout.
 If that doesn't reconnect us, we would be willing to meet in person with them, learn more about their situation and encourage them rejoin.
 
 What is your plan for dealing with disappearing mentors? Please be as specific as possible.::
-...
+It's highly unlikely that one of our mentors would disappear as that would mean they would be disappearing from their other roles within the Arquillian project as well. But we are a close knit community and know each other very well. Like with disappearing students, we would get face-to-face with the mentors, either over Google Hangout or in person, help understand their situation and find a way to get them back on course.
++
+If they are unable to continue as a mentor, I'm confident other members of the Arquillian community would volunteer to step into that role. It's like that the mentors will be employs of Red Hat. Participating as a mentor will be part of their job duties and, if all else fails, Red Hat management can work with the mentors to get them back on task.
 
 What steps will you take to encourage students to interact with your project's community before, during and after the program?::
-...
+We plan to communicate with them on the forums/mailinglist and on IRC. This method proved to work amazingly well last year, and the ideas flowed like water.
 
 Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.::
-...
+Leslie Hawthorn, former GSoC administrator (and now Red Hat colleague) Anil Saldhana, administrator for the JBoss orgnaization (both last year and this year)
 
 Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.::
-...
+JBoss Forge - This project seems to have new contributors every week. The ideas being explored in that project seem endless and the enthusiasm from contributors is impressive.
 
 What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?::
-...
+We will make them feel a welcomed part of the community on day 1, as we do with all individuals who express interest in the Arquillian project. We have a strong reputation for being a friendly and inviting community and, honestly, it's because we love doing it. For a student to leave the project at the end of the summer, it would mean leaving the friendships that we established over the course of the program, and it's those bonds that help keep them involved. We are also praise our contributors very highly and make it in their best interest to continue being part of the community as a vehicle to their own professional success.
