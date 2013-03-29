@@ -24,22 +24,45 @@ Who will be the organization's administrator?::
 Dan Allen (proposed)
 
 Describe your organization::
-Arquillian is an innovative and highly extensible testing platform (not only for the JVM) that enables developers to easily create automated integration, functional and acceptance tests.
+Arquillian is an open source, innovative and highly extensible testing platform for the JVM, and beyond, that enables developers to easily create automated integration, functional and acceptance tests.
+The Arquillian architecture encourages reuse of existing libraries, frameworks, servers and methodologies in an effort to foster a unified testing ecosystem and improve the overall quality of software, especially in open source.
+The Arquillian community consists of more that 100 activate contributors that represent many organizations and countries, and continues to grow through programs such as GSoC.
 
 Why is your organization applying to participate in Google Summer of Code 2013?::
-...
+We love new ideas and innovation and we love helping new contributors become successful by sharing those ideas and collaborating in the Arquillian community.
+GSoC is an excellent program for giving students the opportunity to discover their own potential and the significant impact it can have on a growing community.
+We mentored two students in the program last year and saw them mature from newcomers to vital contributors to the project.
+By transitioning to a participating organization, we hope to be able to open up that opportunity to even more students.
 
 What do you hope to gain by participating?::
-...
+Above all, a sense of pride the comes from helping students discover and grow their talents through peer feedback and review, becoming part of a community and making a name for themselves.
+It's truly a priviledge for us to be able to spend time with individuals who will one day be the leaders in the open source community, and if we're lucky, our own community.
 
 Has your organization participated in past Google Summer of Codes? (yes/no)::
-Partially, see bellow.
+Yes, as a member of the JBoss organization.
 
 If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.::
-We got 2 students accepted under the umbrella of JBoss organization (Arquillian was most successful of organization's sub-projects). One student was highly successful and he is essential member of the project, reaching out of original scope of the GSoC project. Second student has failed to deliver more than just code contributions and right after the end of the project, he disappeared.
+The Arquillian project participated in 2012 as mentors within the JBoss organization.
+This year we intend to graduate to a top-level participating organization, invigorated by the success receiving proposals and mentoring two wildly successful students.
+
+Although we had 6 very strong student applications last year, out of fairness to the other participating projects in the JBoss organization, we were limited to only 2 of the 8 slots reserved.
+Both students completed their projects without any issues.
+
+Although one of the students drifted away from the project after the summer, we're thrilled to share the the other student, Jakub Narloch, has become a leading member of the project.
+In fact, I'm confident he's one of the more successful students in the history of GSoC.
+
+Jakub approached the Arquillian project with tremendous enthusiasm and a well-written proposal.
+He was so eager, in fact, that the code samples in his proposal were evolving into a working prototype as we discussed it with him.
+Within 24 hours of coding beginning, he managed to make an alpha release of the his module, from which the community could immediately start using.
+By the end of the summer, that module had matured into several components that went well beyond the original proposal, which he released as a final beta.
+A few weeks later, now a full member of the Arquillian project, he made the first stable release.
+At the beginning of the year, Jakub was named the lead developer on that software module and is already working on several others.
+
+We were inspired by Jakub's story and we want that story to be repeated within our project many more times.
 
 If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?::
-Arquillian has participated under the umbrella of another organization (JBoss), but has never applied directly to be a participating organization.
+Arquillian participated as a member of the JBoss organization in 2012.
+This is the first year Arquillian is applying as a top-level participating organization.
 
 What Open Source Initiative approved license(s) does your project use?::
 Apache License, Version 2.0 (ASLv2)
@@ -58,13 +81,17 @@ What is the main IRC channel for your organization?::
 #arquillian on FreeNode IRC
 
 Who will be your backup organization administrator?::
-Sarah White (proposed)
+Sarah White (graphite6)
 
 What criteria did you use to select the mentors? Please be as specific as possible.::
-Every core contributor of the project has a chance to be a mentor in case he is interested in leading student's projects.
+Every core contributor of the project has a chance to be a mentor in case he or she is interested in leading the student's projects.
 
 What is your plan for dealing with disappearing students? Please be as specific as possible.::
-...
+The members of our community share a very strong bond.
+We often meet with each other face-to-face whenever we need to reinforce that bond.
+We plan to use this technique to help reinvigorate students which may be struggling, losing interest or getting out of touch.
+As a first measure, we will attempt to meet them face-to-face on Google Hangout.
+If that doesn't reconnect us, we would be willing to meet in person with them, learn more about their situation and encourage them rejoin.
 
 What is your plan for dealing with disappearing mentors? Please be as specific as possible.::
 ...
