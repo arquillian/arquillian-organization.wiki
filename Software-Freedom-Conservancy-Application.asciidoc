@@ -47,6 +47,8 @@ Please give us the main link to the projects primary website.
 
 http://arquillian.org
 
+https://github.com/shrinkwrap (sub-project)
+
 [quote]
 Please give us a URL to a code repository we can clone and/or
 checkout.
