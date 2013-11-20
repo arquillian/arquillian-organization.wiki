@@ -196,7 +196,7 @@ for more than five years, you need only to list such inactive
 contributors if they made substantial contributions.
 ____
 
-* Aslak Knutsen <aslak.tux@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
+* Aslak Knutsen <aslak@4fs.no>, Red Hat, Inc. Active: Nov 2009 - present
 * Dan Allen <dan.j.allen@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
 * Andrew Rubinger <alr@alrubinger.com>, Red Hat, Inc. Active: Aug 2009 - present (counting ShrinkWrap)
 * Pete Muir <pmuir@redhat.com>, Red Hat, Inc. Active: Nov 2009 - present?
