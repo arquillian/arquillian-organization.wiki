@@ -12,6 +12,18 @@ and cons of the various organizations you've applied to?
 [quote]
 Please give a detailed description of the project.
 
+Arquillian (http://arquillian.org) is a testing platform for Java and the JVM, licensed under the Apache-2.0 License. Consisting of a core library and dozens of extensions (http://github.com/arquillian), Arquillian unifies the vast ecosystem of testing libraries for the JVM. The primary function of Arquillian is to handle all the plumbing of container management, deployment and framework configuration so developers can focus on writing real, automated integration, functional and acceptance tests for their applications.
+
+NOTE: Arquillian Drone, one of the most mature extensions, is an integration with another Software Freedom Conservancy member project, Selenium.
+
+We believe the guiding principles of Arquillian set it apart from other solutions and bring value to the free software industry:
+
+* Tests should be portable to any supported container
+* Tests should be executable from both the IDE and the build tool
+* The platform should extend or integrate existing test frameworks
+
+Arquillian is widely adopted by enterprise Java developers. It also has a long tail of uses in other contexts that fuel innovation. Most notably, Arquillian is the official test harness for Context and Dependency Injection for the Java EE Platform (CDI), one of the most prominent standards in the Java EE platform--the primary deliverable of the Java Community Process (JCP). In 2011, Arquillian received the prestigious Duke's Choice Award (https://www.java.net/dukeschoice/2011), an award sponsored by Oracle and the Java Community. In 2013, Arquillian was adopted by Netflix and acknowledged during a keynote at AWS re:Invent as a core component of all their OSS cloud projects.
+
 [quote]
 What FLOSS License(s) does your project use?  Please include the
 primary license, and list other licenses for code that is included.
