@@ -12,7 +12,9 @@ and cons of the various organizations you've applied to?
 [quote]
 Please give a detailed description of the project.
 
-Arquillian (http://arquillian.org) is a testing platform for Java and the JVM, licensed under the Apache-2.0 License. Consisting of a core library and dozens of extensions (http://github.com/arquillian), Arquillian unifies the vast ecosystem of testing libraries for the JVM. The primary function of Arquillian is to handle all the plumbing of container management, deployment and framework configuration so developers can focus on writing real, automated integration, functional and acceptance tests for their applications.
+Arquillian (http://arquillian.org) is a testing platform for Java and the JVM, licensed under the Apache-2.0 License. Arquillian unifies the vast ecosystem of testing libraries for the JVM. It consists of a core library and dozens of extensions (http://github.com/arquillian).
+
+The primary function of Arquillian is to handle all the plumbing of container management, deployment and framework configuration so developers can focus on writing real, automated integration, functional and acceptance tests for their applications.
 
 NOTE: Arquillian Drone, one of the most mature extensions, is an integration with another Software Freedom Conservancy member project, Selenium.
 
