@@ -3,6 +3,12 @@ Why does your project want to join Conservancy?  Specifically, what
 benefits do you expect to take advantage of immediately and within a
 few years?
 
+By seeking membership, our goal is to secure the project's longevity and FOSS values by allowing the Conservancy to handle matters other than software development and documentation and letting the developers focus on innovation and community growth.
+
+Being a member of the Conservancy alone provides a huge benefit to the project. It moves it from Red Hat to a vendor-neutral location. We've heard from many companies and individuals that making Arquillian vendor-neutral will allow them to participate in the project, either for the first time or to a greater degree.
+
+We're also interested in running an event or conference around Arquillian, or joining in one with Selenium. Arquillian has a vast ecosystem of integrations that can no longer be squeezed into a handful of talks at a conference. With an entire event focused on Arquillian or enterprise testing, these integrations would get an opportunity to get recognized.
+
 [quote]
 Conservancy does encourage projects to apply to multiple non-profit
 homes to find the best fit.  Does your project have an application
