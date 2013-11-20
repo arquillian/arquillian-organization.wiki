@@ -197,8 +197,10 @@ ____
 * Pete Muir <pmuir@redhat.com>, Red Hat, Inc. Active: Nov 2009 - present?
 * ...
 
-http://www.ohloh.net/p/arquillian/contributors/summary
-http://arquillian.org/community/contributors
+Contributor reports::
+
+* http://www.ohloh.net/p/arquillian/contributors/summary
+* http://arquillian.org/community/contributors
 
 [quote]
 Please include any other pertinent information not given above that
