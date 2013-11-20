@@ -24,7 +24,9 @@ We believe the guiding principles of Arquillian set it apart from other solution
 * Tests should be executable from both the IDE and the build tool
 * The platform should extend or integrate existing test frameworks
 
-Arquillian is widely adopted by enterprise Java developers. It also has a long tail of uses in other contexts that fuel innovation. Most notably, Arquillian is the official test harness for Context and Dependency Injection for the Java EE Platform (CDI), one of the most prominent standards in the Java EE platform--the primary deliverable of the Java Community Process (JCP). In 2011, Arquillian received the prestigious Duke's Choice Award (https://www.java.net/dukeschoice/2011), an award sponsored by Oracle and the Java Community. In 2013, Arquillian was adopted by Netflix and acknowledged during a keynote at AWS re:Invent as a core component of all their OSS cloud projects.
+Arquillian is widely adopted by enterprise Java developers. It also has a long tail of uses in other contexts that fuel innovation. Most notably, Arquillian is the official test harness for Context and Dependency Injection for the Java EE Platform (CDI), one of the most prominent standards in the Java EE platform--the primary deliverable of the Java Community Process (JCP).
+
+In 2011, Arquillian received the prestigious Duke's Choice Award (https://www.java.net/dukeschoice/2011), an award sponsored by Oracle and the Java Community. In 2013, Arquillian was adopted by Netflix and acknowledged during a keynote at AWS re:Invent as a core component of all their OSS cloud projects.
 
 [quote]
 What FLOSS License(s) does your project use?  Please include the
