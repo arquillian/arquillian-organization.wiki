@@ -166,6 +166,7 @@ Development of Arquillian has been sponsored by Red Hat since the formation of t
 * Gradle integrates with Arquillian to handle deployments to Java EE and Servlet containers
 * Red Hat uses Arquillian for testing JBoss EAP and other products
 * Google uses Arquillian as the basis of the TCK for Google App Engine
+* Apache DeltaSpike uses Arquillian as the basis for it's test harness
 
 Red Hat has indicated its willingness to transfer ownership of the project to the Free Software Conservancy.
 
@@ -177,6 +178,8 @@ counts to your user mailing list)?
 The project has received contributions from over 150 developers (http://arquillian.org/community/contributors) across dozens of companies and organizations.
 
 Aslak, any idea about size of userbase?
+The project Core had 127.000 downloads last year, with monthly growth.
+
 
 [quote]
 ____
