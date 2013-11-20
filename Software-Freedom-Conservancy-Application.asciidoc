@@ -102,16 +102,22 @@ Are you aware of anyone in your project, individual or company,
 holding a patent in any jurisdiction that are in any way related to
 your project?
 
+No.
+
 [quote]
 Has your project ever had legal trouble, been involved in legal
 proceedings or received a letter accusing your project of patent,
 copyright, trademark or other types of infringement?
+
+No.
 
 [quote]
 Please give a brief history of the project, focusing on how the
 community developed and the general health of the community.  Be sure
 to include information on any forks or other disputes that have
 occurred in the community.
+
+http://arquillian.org/invasion/origins
 
 [quote]
 Please explain how your project is governed.  Who makes the decisions
@@ -124,11 +130,15 @@ training services (such as deployment, administration or other such
 services of the software for users) to your user base?  If so, how do
 you structure (or seek to structure) this work?
 
+No. We want to focus on development and community growth exclusively. We encourage supporters of the project to offer these services for their own customers and clients.
+
 [quote]
 Is anyone in the project currently offering a Software as a Service
 system based on project?  If so, how is that offering governed,
 coordinated and is the software that runs the service made fully
 available to your users?
+
+No.
 
 [quote]
 If your project runs on Linux-based systems, please list all the
@@ -146,24 +156,49 @@ of them in detail and explain their nature. Even tangential
 affiliations and relationships, or potential affiliations that you
 plan to create should be included.
 
+Development of Arquillian has been sponsored by Red Hat since the formation of the project in 2010 (https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b).
+
+* The CDI specification, one of the components of Java EE, uses Arquillian for its TCK
+* Wildfly, a JBoss Community project, uses Arquillian for its test suite
+* Apache TomEE uses Arquillian for its test harness
+* Gradle integrates with Arquillian to handle deployments to Java EE and Servlet containers
+* Red Hat uses Arquillian for testing JBoss EAP and other products
+* Google uses Arquillian as the basis of the TCK for Google App Engine
+
+Red Hat has indicated its willingness to transfer ownership of the project to the Free Software Conservancy.
+
 [quote]
 Approximately how many users does your project have, and what items
 lead you to believe your userbase is of a particular size (e.g., post
 counts to your user mailing list)?
 
+The project has received contributions from over 150 developers (http://arquillian.org/community/contributors) across dozens of companies and organizations.
+
+Aslak, any idea about size of userbase?
+
 [quote]
+____
 Please list the names, email addresses, and affiliations (e.g.,
 employer) of key developers and major contributors.  Include both
 current and past contributors and developers.  Please include date
 ranges of when those developers/contributors were active.
 
-[quote]
 Please make this list as extensive and complete as possible.  You need
 not include every last person who sent one patch, but please include
 at least those who regularly sent patches or were/are regular
 contributors.  If you project has contributors who have been inactive
 for more than five years, you need only to list such inactive
 contributors if they made substantial contributions.
+____
+
+* Aslak Knutsen <aslak.tux@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
+* Dan Allen <dan.j.allen@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
+* Andrew Rubinger <alr@alrubinger.com>, Red Hat, Inc. Active: Aug 2009 - present (counting ShrinkWrap)
+* Pete Muir <pmuir@redhat.com>, Red Hat, Inc. Active: Nov 2009 - present?
+* ...
+
+http://www.ohloh.net/p/arquillian/contributors/summary
+http://arquillian.org/community/contributors
 
 [quote]
 Please include any other pertinent information not given above that
