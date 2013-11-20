@@ -205,3 +205,5 @@ Contributor reports::
 [quote]
 Please include any other pertinent information not given above that
 you feel we should review with your application.
+
+As the leadership of the Arquillian project, we passionately believe in the principles of Open Source Software. We want to ensure these values are protected within this project. We are also passionate about improving software quality through real testing. We look forward to the prospect of Arquillian joining the Software Freedom Conservancy.
