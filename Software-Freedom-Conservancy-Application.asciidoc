@@ -200,6 +200,7 @@ ____
 * Dan Allen <dan.j.allen@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
 * Andrew Rubinger <alr@alrubinger.com>, Red Hat, Inc. Active: Aug 2009 - present (counting ShrinkWrap)
 * Pete Muir <pmuir@redhat.com>, Red Hat, Inc. Active: Nov 2009 - present?
+* Bartosz Majsak <bartosz.majsak@gmail.com>, Cambridge Technology Partners, Active: Sep 2011 - present
 * ...
 
 Contributor reports::
