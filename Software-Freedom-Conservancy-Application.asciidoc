@@ -161,6 +161,7 @@ plan to create should be included.
 Development of Arquillian has been sponsored by Red Hat since the formation of the project in 2010 (https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b).
 
 * The CDI specification, one of the components of Java EE, uses Arquillian for its TCK
+* The BeanValidation specification, one of the components of Java EE, uses Arquillian for its TCK
 * Wildfly, a JBoss Community project, uses Arquillian for its test suite
 * Apache TomEE uses Arquillian for its test harness
 * Gradle integrates with Arquillian to handle deployments to Java EE and Servlet containers
