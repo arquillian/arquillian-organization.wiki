@@ -219,8 +219,8 @@ is it displayed and what is its license?
 
 Yes. The project logo (“Ike”) was created by Cheyenne Weaver of Red Hat in March
 2010 using a http://in.relation.to/Bloggers/HelpUsSelectAnArquillianLogo[public
-design process]. The license of this logo is unclear. It's displayed prominently
-on the Arquillian project http://arquillian.org[home page] and
+design process]. The license of this logo is unclear. The logo is displayed
+prominently on the Arquillian project http://arquillian.org[home page] and
 http://arquillian.org/invasion/spread[logo page].
 
 Additional artwork for the project was done by Sarah White (from 2011 - 2013).
