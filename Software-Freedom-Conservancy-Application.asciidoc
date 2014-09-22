@@ -262,7 +262,7 @@ project? How do you resolve disputes, particularly about non-code issues?
 
 The project governance is not well defined at the moment. The project as a whole
 is overseen by Aslak Knutsen. Each of the modules/components has as designated
-project lead (see http://arquillian.org/modules).
+project lead (see http://arquillian.org/modules[]).
 
 Disputes are resolved primary through public discussion on the forums or IRC. If
 a legal or security issue arises, the project relies on assistance from the Red
