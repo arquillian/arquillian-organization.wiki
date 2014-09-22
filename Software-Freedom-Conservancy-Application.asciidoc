@@ -173,18 +173,21 @@ We anticipate the distribution of funds to fall into three categories:
 
 The most important part of growing an OSS project is getting face time with the
 community members. Thus, we will seek to raise funds to support travel of the
-core development and advocacy team. We'd also like to offer sponsership for
+core development and advocacy team. We'd also like to offer sponsorship for
 community members to travel to events, either to speak or participate.
 
 Hacking on new innovations is a core value of the Arquillian community. Thus,
 we'd like to run events (standalone or in concert with an existing event),
-including with hackfests, unconferences and, perhaps, formal conferences.
+including with hackfests, unconferences and, perhaps, formal conferences
+(globally, though primarily in the Americas and Europe). We'd like assistance from
+Conservancy or member projects to help organize and run these events, at least
+the first couple of times.
 
 Finally, Arquillian is in need of modernization of its infrastructure. In
 particular, we are looking for hosting for any service that Red Hat currently
-runs on the project's behalf, such as the discussion list / forums. We'd also
-like to update the project site and may require design resources that Red Hat
-previously provided.
+runs on the project's behalf, such as the discussion list, forums, issue tracker
+and wiki. We'd also like to update the project site and may require design
+resources that Red Hat previously provided.
 
 [quote.question]
 Is your project able and willing to participate in fundraising campaigns with
