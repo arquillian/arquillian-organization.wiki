@@ -21,12 +21,11 @@ them to participate in the project, either for the first time or to a greater
 extent. Becoming a member of the Conservancy alone provides a huge benefit for
 the project by transitioning it from Red Hat to a vendor-neutral location. 
 
-We're also interested in running hackfests, conferences and/or other events
-around Arquillian, or joining forces with Selenium, another Conservancy member.
-Arquillian has a vast ecosystem of integrations that can no longer be squeezed
-into a handful of talks at a conference. With an entire event focused on
-Arquillian or enterprise testing, these integrations would have an opportunity to
-get recognized.
+Longer term, we're also interested in running hackfests, conferences and other
+events focused on Arquillian, or joining forces with Selenium, another Conservancy
+member. Arquillian has a vast ecosystem of integrations that have outgrowth a
+handful of talks at a conference. With an entire event focused on Arquillian (or
+enterprise testing), these integrations have an opportunity to be recognized.
 
 [quote.question]
 Conservancy does encourage projects to apply to multiple non-profit homes to
