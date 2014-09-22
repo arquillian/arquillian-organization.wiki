@@ -18,8 +18,8 @@ documentation.
 Arquillian supports a wide variety of platforms for testing. We've heard from
 many companies and individuals that making Arquillian vendor-neutral will allow
 them to participate in the project, either for the first time or to a greater
-degree. Becoming a member of the Conservancy alone provides a huge benefit for
-the project by moving it from Red Hat to a vendor-neutral location. 
+extent. Becoming a member of the Conservancy alone provides a huge benefit for
+the project by transitioning it from Red Hat to a vendor-neutral location. 
 
 We're also interested in running hackfests, conferences and/or other events
 around Arquillian, or joining forces with Selenium, another Conservancy member.
