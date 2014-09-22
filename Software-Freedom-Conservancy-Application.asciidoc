@@ -33,6 +33,8 @@ find the best fit. Does your project have an application pending with any other
 non-profit homes? What do you see as the pros and cons of the various
 organizations you've applied to?
 
+No, Arquillian has no other applications pending.
+
 We've considered many of the other non-profit homes, including the Apache
 Software Foundation, the Eclipse Foundation and SPI. While we have great respect
 for these other homes, we do not see them as a good fit for Arquillian.
