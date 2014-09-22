@@ -167,7 +167,7 @@ behalf? Where geographically do you want those activities to take place?
 
 We anticipate the distribution of funds to fall into three categories:
 
-* Travel (core team and community rewards)
+* Travel (core team and community members we want to sponsor)
 * Events
 * Infrastructure and services
 
