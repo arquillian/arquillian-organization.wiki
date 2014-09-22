@@ -1,164 +1,317 @@
-[quote]
-Why does your project want to join Conservancy?  Specifically, what
-benefits do you expect to take advantage of immediately and within a
-few years?
+= Software Freedom Conservancy Application: Arquillian
+Aslak Knutsen <aslak@4fs.no>; Dan Allen <dan.j.allen@gmail.com>
+2014-09-21
+ifdef::env-github[:showtitle!:]
 
-By seeking membership, our goal is to secure the project's longevity and FOSS values by allowing the Conservancy to handle matters other than software development and documentation and letting the developers focus on innovation and community growth.
+[quote.question]
+Why does your project want to join Conservancy? Specifically, what benefits do
+you expect to take advantage of immediately and within a few years?
 
-Being a member of the Conservancy alone provides a huge benefit to the project. It moves it from Red Hat to a vendor-neutral location. We've heard from many companies and individuals that making Arquillian vendor-neutral will allow them to participate in the project, either for the first time or to a greater degree.
+By seeking membership, our goal is to secure the project's longevity and FOSS
+values by allowing Conservancy to administer its non-technical infrastructure
+(holding assets, legal protection, fiscal oversight, etc), thus freeing up
+developers to focus on innovation, community growth and documentation.
 
-We're also interested in running an event or conference around Arquillian, or joining in one with Selenium. Arquillian has a vast ecosystem of integrations that can no longer be squeezed into a handful of talks at a conference. With an entire event focused on Arquillian or enterprise testing, these integrations would get an opportunity to get recognized.
+// perhaps mention goal to establish at least _some_ governance guidelines?
 
-[quote]
-Conservancy does encourage projects to apply to multiple non-profit
-homes to find the best fit.  Does your project have an application
-pending with any other non-profit homes?  What do you see as the pros
-and cons of the various organizations you've applied to?
+Arquillian supports a wide variety of platforms for testing. We've heard from
+many companies and individuals that making Arquillian vendor-neutral will allow
+them to participate in the project, either for the first time or to a greater
+degree. Becoming a member of the Conservancy alone provides a huge benefit for
+the project by moving it from Red Hat to a vendor-neutral location. 
 
-[quote]
+We're also interested in running hackfests, conferences and/or other events
+around Arquillian, or joining forces with Selenium, another Conservancy member.
+Arquillian has a vast ecosystem of integrations that can no longer be squeezed
+into a handful of talks at a conference. With an entire event focused on
+Arquillian or enterprise testing, these integrations would have an opportunity to
+get recognized.
+
+[quote.question]
+Conservancy does encourage projects to apply to multiple non-profit homes to
+find the best fit. Does your project have an application pending with any other
+non-profit homes? What do you see as the pros and cons of the various
+organizations you've applied to?
+
+We've considered many of the other non-profit homes, including the Apache
+Software Foundation, the Eclipse Foundation and SPI. While we have great respect
+for these other homes, we do not see them as a good fit for Arquillian.
+
+We believe strongly that Arquillian needs to define its own development and
+community process to continue to grow and succeed. Both Apache and Eclipse
+require a formal (i.e., heavy) development process that we believe could
+threaten the project's culture, or worse, cripple the project's momentum. We
+need a home that provides support and protection for the project, but does not
+attempt to interfere with the development and community process.
+
+What attracts us to Conservancy over a basic fiscal sponser like SPI is the
+chance at a strong relationship with member projects, such as Selenium, and the
+strong legal protections given the wide number of integrations Arquillian has.
+
+Everytime we discuss it, we always come to the same conclusion, Conservancy has
+the right values and the right level of involvement in projects to help
+Arquillian flourish.
+
+[quote.question]
 Please give a detailed description of the project.
 
-Arquillian (http://arquillian.org) is a testing platform for Java and the JVM, licensed under the Apache-2.0 License. Arquillian unifies the vast ecosystem of testing libraries for the JVM. It consists of a core library and dozens of extensions (http://github.com/arquillian).
+http://arquillian.org[Arquillian] is a testing platform for Java and the JVM,
+licensed under the Apache-2.0 License. Arquillian unifies the vast ecosystem of
+testing libraries for JVM and mobile applications. It consists of a core library
+and dozens of http://github.com/arquillian[extensions / modules].
 
-The primary function of Arquillian is to handle all the plumbing of container management, deployment and framework configuration so developers can focus on writing real, automated integration, functional and acceptance tests for their applications.
+The primary function of Arquillian is to handle all the plumbing of managing
+containers, devices or runtimes, application deployment and framework
+configuration so developers can focus on writing real, automated integration,
+functional and acceptance tests for their applications.
 
-NOTE: Arquillian Drone, one of the most mature extensions, is an integration with another Software Freedom Conservancy member project, Selenium.
+NOTE: Arquillian Drone, one of the most mature extensions, is an integration
+with Selenium, another Software Freedom Conservancy member project.
 
-We believe the guiding principles of Arquillian set it apart from other solutions and bring value to the free software industry:
+We believe the guiding principles of Arquillian set it apart from other
+solutions and bring value to the free software ecosystem:
 
-* Tests should be portable to any supported container
+* Tests should be portable to any supported container, device or runtime
 * Tests should be executable from both the IDE and the build tool
 * The platform should extend or integrate existing test frameworks
 
-Arquillian is widely adopted by enterprise Java developers. It also has a long tail of uses in other contexts that fuel innovation. Most notably, Arquillian is the official test harness for Context and Dependency Injection for the Java EE Platform (CDI), one of the most prominent standards in the Java EE platform--the primary deliverable of the Java Community Process (JCP).
+Arquillian is widely adopted by enterprise Java developers. It also has a long
+tail of uses in other contexts that fuel innovation. Most notably, Arquillian is
+the official test harness for Context and Dependency Injection for the Java EE
+Platform (CDI), one of the most prominent standards in the Java EE platform,
+which itself is the primary deliverable of the Java Community Process (JCP).
 
-The core library was downloaded more than 100,000 times since this time last year, now exceeding 10,000 downloads per month.
+The core library was downloaded more than 175,000 times since this time last
+year, now exceeding 15,000 downloads per month.
 
-In 2011, Arquillian received the prestigious Duke's Choice Award (https://www.java.net/dukeschoice/2011), an award sponsored by Oracle and the Java Community. In 2013, Arquillian was adopted by Netflix and acknowledged during a keynote at AWS re:Invent as a core component of all their OSS cloud projects.
+In 2011, Arquillian received the prestigious
+https://www.java.net/dukeschoice/2011[Duke's Choice Award] an award sponsored by
+Oracle and the Java Community. In 2013, Arquillian was adopted by Netflix and
+acknowledged during
+http://arquillian.org/blog/2013/11/18/jakub-netflix-cloud-prize-aws-reinvent[a
+keynote at AWS re:Invent] as a core component of all their OSS cloud projects.
 
-[quote]
-What FLOSS License(s) does your project use?  Please include the
-primary license, and list other licenses for code that is included.
-Please be sure to include information on documentation
-licensing as well as software licensing.
+[quote.question]
+What FLOSS License(s) does your project use? Please include the primary license,
+and list other licenses for code that is included. Please be sure to include
+information on documentation licensing as well as software licensing.
 
-The source code of the project, including all modules, is under the Apache-2.0 license.
+The source code of the project, including all modules, is available under the
+Apache-2.0 license. The website and documentation is under the CC BY 3.0
+license.
 
-The website and documentation is under the CC BY 3.0 license.
+[quote.question]
+Please give us your roadmap and plans for future development of the project,
+including both code and community plans.
 
-[quote]
-Please give us your roadmap and plans for future development of the
-project, including both code and community plans.
+TODO: aslak
 
-[quote]
+[quote.question]
 Please give us the main link to the projects primary website.
 
-http://arquillian.org
+Main project::
+  * http://arquillian.org
 
-https://github.com/shrinkwrap (sub-project)
+Sister project::
+  * https://github.com/shrinkwrap
 
-[quote]
-Please give us a URL to a code repository we can clone and/or
-checkout.
+[quote.question]
+Please give us a URL to a code repository we can clone and/or checkout.
 
-List of repositories:: http://github.com/arquillian
-Core repository:: http://github.com/arquillian/arquillian-core
+Arquillian projects are stored in Git and hosted on GitHub.
 
-[quote]
-Have you ever had funds held by the project, or by any individual on
-behalf of the project?  How and for what did you spend those funds?
-Are there funds remaining?  If so, who is holding them now?
+List of repositories::
+  * http://github.com/arquillian
 
-[quote]
-Do you have any ongoing fundraising programs for your project?  How do
-they operate, and how much funding is brought in through these mechanisms
-currently?  Where do you expect most of your donor base to be
-geographically?
+Core repository::
+  * http://github.com/arquillian/arquillian-core
 
-[quote]
-Going forward, once inside Conservancy, how do you expect to spend funds
-that you raise?  What types of activity do you want to ask Conservancy to
-take on your behalf?  Where geographically do you want those activities
-to take place?
+Website repository::
+  * https://github.com/arquillian/arquillian.github.com
 
-[quote]
-Is your project able and willing to participate in fundraising
-campaigns with Conservancy on an annual or perhaps more frequent
-basis?
+[quote.question]
+Have you ever had funds held by the project, or by any individual on behalf of
+the project? How and for what did you spend those funds? Are there funds
+remaining? If so, who is holding them now?
 
-[quote]
+No.
+
+[quote.question]
+Do you have any ongoing fundraising programs for your project? How do they
+operate, and how much funding is brought in through these mechanisms currently?
+Where do you expect most of your donor base to be geographically?
+
+No.
+
+The primary reason we don't have fundraising programs is because Red Hat didn't
+require or encourage this of projects. We do, however, have several companies
+that have expressed a willingness to fund the project, and we expect Red Hat
+will too once Arquillian is accepted into Conservancy. These companies are
+primarily based in the Americas and Western Europe.
+
+List of candidate supporters:
+
+* Red Hat
+* Oracle
+* IBM
+* Tomitribe
+* Gradleware
+* Netflix
+
+[quote.question]
+Going forward, once inside Conservancy, how do you expect to spend funds that
+you raise? What types of activity do you want to ask Conservancy to take on your
+behalf? Where geographically do you want those activities to take place?
+
+We anticipate the distribution of funds to fall into three categories:
+
+* Travel (core team and community rewards)
+* Events
+* Infrastructure and services
+
+The most important part of growing an OSS project is getting face time with the
+community members. Thus, we will seek to raise funds to support travel of the
+core development and advocacy team. We'd also like to offer sponsership for
+community members to travel to events, either to speak or participate.
+
+Hacking on new innovations is a core value of the Arquillian community. Thus,
+we'd like to run events (standalone or in concert with an existing event),
+including with hackfests, unconferences and, perhaps, formal conferences.
+
+Finally, Arquillian is in need of modernization of its infrastructure. In
+particular, we are looking for hosting for any service that Red Hat currently
+runs on the project's behalf, such as the discussion list / forums. We'd also
+like to update the project site and may require design resources that Red Hat
+previously provided.
+
+[quote.question]
+Is your project able and willing to participate in fundraising campaigns with
+Conservancy on an annual or perhaps more frequent basis?
+
+We'd be willing, but may only be able to commit on an annual basis until it's
+clear how much time pressure is lifted by joining Conservancy and how it impacts
+participation (hopefully positively). Under Red Hat, it's been unclear what our
+resource capacity is and the willingness of the community to help with such
+responsibilities.
+
+[quote.question]
 Does your project owe funds to anyone?
 
 No.
 
-[quote]
-Who currently holds your projects' trademarks, if any?  When was your
-projects' name first used, and who used it?
+[quote.question]
+Who currently holds your projects' trademarks, if any? When was your projects'
+name first used, and who used it?
 
-[quote]
-Does you project have a logo?  If so, who drew it, when did they draw
-it, where is it displayed and what is its license? 
+Red Hat. The name was first used when the source repository and issue tracker
+were setup between Aug and Sep 2009. Project members from Red Hat first used the
+project name around Sep 2009. It was first presented publically in Nov 2009
+during a short session at Devoxx.
 
-[quote]
-Are you aware of anyone in your project, individual or company,
-holding a patent in any jurisdiction that are in any way related to
-your project?
+[quote.question]
+Does you project have a logo? If so, who drew it, when did they draw it, where
+is it displayed and what is its license? 
 
-No.
+Yes. The project logo (“Ike”) was created by Cheyenne Weaver of Red Hat in March
+2010 using a http://in.relation.to/Bloggers/HelpUsSelectAnArquillianLogo[public
+design process]. The license of this logo is unclear. It's displayed prominently
+on the Arquillian project http://arquillian.org[home page] and
+http://arquillian.org/invasion/spread[logo page].
 
-[quote]
-Has your project ever had legal trouble, been involved in legal
-proceedings or received a letter accusing your project of patent,
-copyright, trademark or other types of infringement?
+Additional artwork for the project was done by Sarah White (from 2011 - 2013).
+This includes the design of the project website, the Drone logo, Ike's body and
+diagrams that frequently appear in presentation slides. This artwork is
+available in the
+https://github.com/arquillian/arquillian-artwork[arquillian-artwork] repository,
+owned by the project and is released by under the CC BY 3.0 license.
 
-No.
+Red Hat has indicated its willingness to transfer ownership of the project,
+including the artwork and name, to the Software Freedom Conservancy.
 
-[quote]
-Please give a brief history of the project, focusing on how the
-community developed and the general health of the community.  Be sure
-to include information on any forks or other disputes that have
-occurred in the community.
-
-http://arquillian.org/invasion/origins
-
-[quote]
-Please explain how your project is governed.  Who makes the decisions
-in the project?  How do you resolve disputes, particularly about
-non-code issues?
-
-[quote]
-Does your project currently offer, or wish to offer any consulting or
-training services (such as deployment, administration or other such
-services of the software for users) to your user base?  If so, how do
-you structure (or seek to structure) this work?
-
-No. We want to focus on development and community growth exclusively. We encourage supporters of the project to offer these services for their own customers and clients.
-
-[quote]
-Is anyone in the project currently offering a Software as a Service
-system based on project?  If so, how is that offering governed,
-coordinated and is the software that runs the service made fully
-available to your users?
+[quote.question]
+Are you aware of anyone in your project, individual or company, holding a patent
+in any jurisdiction that are in any way related to your project?
 
 No.
 
-[quote]
-If your project runs on Linux-based systems, please list all the
-distributions that include your project, and what "repository area"
-the package appears in.  If you aren't packaged for any major
-distributions, please tell us why you believe your project hasn't been
-packaged yet.
+[quote.question]
+Has your project ever had legal trouble, been involved in legal proceedings or
+received a letter accusing your project of patent, copyright, trademark or other
+types of infringement?
 
-[quote]
-Does your project have any existing for-profit or non-profit
-affiliations, funding relationships, or other agreements between the
-project and/or key leaders of your project and other organizations?
-Has the project had such affiliations in the past?  Please list of all
-of them in detail and explain their nature. Even tangential
-affiliations and relationships, or potential affiliations that you
-plan to create should be included.
+No.
 
-Development of Arquillian has been sponsored by Red Hat since the formation of the project in 2010 (https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b).
+[quote.question]
+Please give a brief history of the project, focusing on how the community
+developed and the general health of the community. Be sure to include
+information on any forks or other disputes that have occurred in the community.
+
+* http://arquillian.org/invasion/origins
+
+There are no known forks or disputes in the Arquillian community (and we pride
+ourselves on that fact).
+
+[quote.question]
+Please explain how your project is governed. Who makes the decisions in the
+project? How do you resolve disputes, particularly about non-code issues?
+
+The project governance is not well defined at the moment. The project as a whole
+is overseen by Aslak Knutsen. Each of the modules/components has as designated
+project lead (see http://arquillian.org/modules).
+
+Disputes are resolved primary through public discussion on the forums or IRC. If
+a legal or security issue arises, the project relies on assistance from the Red
+Hat legal or security team, respectively. In the 5 years since the start of the
+project, there has been no major dispute to our knowledge.
+
+[quote.question]
+Does your project currently offer, or wish to offer any consulting or training
+services (such as deployment, administration or other such services of the
+software for users) to your user base? If so, how do you structure (or seek to
+structure) this work?
+
+No. We want to focus on development and community growth exclusively. We
+encourage supporters of the project to offer these services for their own
+customers and clients.
+
+[quote.question]
+Is anyone in the project currently offering a Software as a Service system based
+on project? If so, how is that offering governed, coordinated and is the
+software that runs the service made fully available to your users?
+
+No.
+
+[quote.question]
+If your project runs on Linux-based systems, please list all the distributions
+that include your project, and what "repository area" the package appears in. If
+you aren't packaged for any major distributions, please tell us why you believe
+your project hasn't been packaged yet.
+
+Arquillian core is packaged for Fedora / RHEL / CentOS as a dependency of the
+Wildfly package.
+
+* https://apps.fedoraproject.org/packages/arquillian-core
+
+We've had discussions about broadening the packaging Arquillian for Linux-based
+systems.  So far, we've concluded that these packages would not provide much
+benefit to users or help broad adoption because it's not the way JVM developers
+typically consume software.
+
+Arquillian is primarily distributed in Maven Central.
+
+* http://search.maven.org/#search%7Cga%7C1%7Carquillian
+
+[quote.question]
+Does your project have any existing for-profit or non-profit affiliations,
+funding relationships, or other agreements between the project and/or key
+leaders of your project and other organizations? Has the project had such
+affiliations in the past? Please list of all of them in detail and explain their
+nature. Even tangential affiliations and relationships, or potential
+affiliations that you plan to create should be included.
+
+Development of Arquillian has been sponsored by Red Hat since the formation of
+the project in Nov 2009
+(https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b).
 
 * The CDI specification, one of the components of Java EE, uses Arquillian for its TCK
 * The BeanValidation specification, one of the components of Java EE, uses Arquillian for its TCK
@@ -167,50 +320,59 @@ Development of Arquillian has been sponsored by Red Hat since the formation of t
 * Gradle integrates with Arquillian to handle deployments to Java EE and Servlet containers
 * Red Hat uses Arquillian for testing JBoss EAP and other products
 * Google uses Arquillian as the basis of the TCK for Google App Engine
-* Apache DeltaSpike uses Arquillian as the basis for it's test harness
+* Apache DeltaSpike uses Arquillian as the basis for its test harness
 
-Red Hat has indicated its willingness to transfer ownership of the project to the Free Software Conservancy.
+Red Hat has indicated its willingness to transfer ownership of the project to
+the Software Freedom Conservancy.
 
-[quote]
-Approximately how many users does your project have, and what items
-lead you to believe your userbase is of a particular size (e.g., post
-counts to your user mailing list)?
+[quote.question]
+Approximately how many users does your project have, and what items lead you to
+believe your userbase is of a particular size (e.g., post counts to your user
+mailing list)?
 
-The project has received contributions from over 150 developers (http://arquillian.org/community/contributors) across dozens of companies and organizations.
+The project has received contributions from over 200 developers
+(http://arquillian.org/community/contributors) across dozens of companies and
+organizations.
 
-Aslak, any idea about size of userbase?
-The project Core had 127.000 downloads last year, with monthly growth.
+The core module had 175,000 downloads last year, with monthly growth.
 
+[quote.question]
+Please list the names, email addresses, and affiliations (e.g., employer) of key
+developers and major contributors. Include both current and past contributors
+and developers. Please include date ranges of when those developers/contributors
+were active.
 
-[quote]
-____
-Please list the names, email addresses, and affiliations (e.g.,
-employer) of key developers and major contributors.  Include both
-current and past contributors and developers.  Please include date
-ranges of when those developers/contributors were active.
-
-Please make this list as extensive and complete as possible.  You need
-not include every last person who sent one patch, but please include
-at least those who regularly sent patches or were/are regular
-contributors.  If you project has contributors who have been inactive
-for more than five years, you need only to list such inactive
-contributors if they made substantial contributions.
-____
-
-* Aslak Knutsen <aslak@4fs.no>, Red Hat, Inc. Active: Nov 2009 - present
-* Dan Allen <dan.j.allen@gmail.com>, Red Hat, Inc. Active: Nov 2009 - present
-* Andrew Rubinger <alr@alrubinger.com>, Red Hat, Inc. Active: Aug 2009 - present (counting ShrinkWrap)
-* Pete Muir <pmuir@redhat.com>, Red Hat, Inc. Active: Nov 2009 - present?
+* Aslak Knutsen <aslak@4fs.no>, Red Hat Inc., Active: Sep 2009 - present
+* Dan Allen <dan.j.allen@gmail.com>, Red Hat Inc., Active: Sep 2009 - Nov 2013; OpenDevise Inc., Active: Nov 2013 - present
 * Bartosz Majsak <bartosz.majsak@gmail.com>, Cambridge Technology Partners, Active: Sep 2011 - present
-* ...
+* Andrew Rubinger <alr@alrubinger.com>, Red Hat Inc., Active: Aug 2009 - present (counting ShrinkWrap)
+* Pete Muir <pmuir@redhat.com>, Red Hat Inc., Active: Sep 2009 - present
+* Lukas Fryc <lfryc@redhat.com>, Red Hat Inc., Active: Oct 2010 - present
+* Karel Piwko <kpiwko@redhat.com>, Red Hat Inc., Active: Feb 2011 - present
+* Stefan Miklosovic <smikloso@redhat.com>, Red Hat Inc., Active: Sep 2013 - present
+* Romain Manni-bucau <rmannibucau@apache.org>, Apache Software Foundation, Active: Sep 2012 - present
+* Thomas Diesler <thomas.diesler@jboss.com>, Red Hat Inc., Active: Jun 2010 - present
+* Juraj Huska <jhuska@redhat.com>, Red Hat Inc., Active: Sep 2011 - present
+* Vineet Reynolds <vineet.reynolds@gmail.com>, Independent, Active: Oct 2011 - Jan 2013; Red Hat Inc., Jan 2013 - present
+* Jakub Narloch <jmnarloch@gmail.com>, Independent, Active: Apr 2012 - present
+* Alex Soto <asotobu@gmail.com>, Independent, Active: Apr 2013 - present
+* Sarah White <graphitefriction@gmail.com>, Independent, Active: Sep 2011 - present
 
 Contributor reports::
 
 * http://www.ohloh.net/p/arquillian/contributors/summary
-* http://arquillian.org/community/contributors
+* http://arquillian.org/community/contributors (sorted by # of contributions)
 
-[quote]
-Please include any other pertinent information not given above that
-you feel we should review with your application.
+[quote.question]
+Please include any other pertinent information not given above that you feel we
+should review with your application.
 
-As the leadership of the Arquillian project, we passionately believe in the principles of Open Source Software. We want to ensure these values are protected within this project. We are also passionate about improving software quality through real testing. We look forward to the prospect of Arquillian joining the Software Freedom Conservancy.
+As the leadership of the Arquillian project, we passionately believe in the
+principles of Open Source Software. We want to ensure these values are protected
+within this project. We are also passionate about improving software quality
+through real testing. We look forward to the prospect of Arquillian joining the
+Software Freedom Conservancy.
+
+////
+vi:tw=80
+////
