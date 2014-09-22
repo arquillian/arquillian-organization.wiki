@@ -7,10 +7,11 @@ ifdef::env-github[:showtitle!:]
 Why does your project want to join Conservancy? Specifically, what benefits do
 you expect to take advantage of immediately and within a few years?
 
-By seeking membership, our goal is to secure the project's longevity and FOSS
-values by allowing Conservancy to administer its non-technical infrastructure
-(holding assets, legal protection, fiscal oversight, etc), thus freeing up
-developers to focus on innovation, community growth and documentation.
+By seeking membership, our goal is to secure the project's longevity and protect
+and preserve its FOSS values and status by allowing Conservancy to administer its
+non-technical infrastructure (holding assets, legal protection, fiscal oversight,
+etc), thus freeing up developers to focus on innovation, community growth and
+documentation.
 
 // perhaps mention goal to establish at least _some_ governance guidelines?
 
