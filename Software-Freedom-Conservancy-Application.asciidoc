@@ -327,6 +327,9 @@ the project in Sep 2009
 * Google uses Arquillian as the basis of the TCK for Google App Engine
 * Apache DeltaSpike uses Arquillian as the basis for its test harness
 
+There are no other funding relationships outside of Red Hat's employment of core
+team members.
+
 Red Hat has indicated its willingness to transfer ownership of the project to
 the Software Freedom Conservancy.
 
