@@ -299,10 +299,10 @@ Wildfly package.
 
 We've had discussions about broadening the packaging Arquillian for Linux-based
 systems.  So far, we've concluded that these packages would not provide much
-benefit to users or help broad adoption because it's not the way JVM developers
+benefit to users or help broaded adoption because it's not the way JVM developers
 typically consume software.
 
-Arquillian is primarily distributed in Maven Central.
+Arquillian's primary distribution channel is Maven Central.
 
 * http://search.maven.org/#search%7Cga%7C1%7Carquillian
 
