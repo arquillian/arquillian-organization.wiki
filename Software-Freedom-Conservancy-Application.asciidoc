@@ -46,11 +46,11 @@ threaten the project's culture, or worse, cripple the project's momentum. We
 need a home that provides support and protection for the project, but does not
 attempt to interfere with the development and community process.
 
-What attracts us to Conservancy over a basic fiscal sponser like SPI is the
+What attracts us to Conservancy over a basic fiscal sponsor like SPI is the
 chance at a strong relationship with member projects, such as Selenium, and the
 strong legal protections given the wide number of integrations Arquillian has.
 
-Everytime we discuss it, we always come to the same conclusion, Conservancy has
+Every time we discuss it, we always come to the same conclusion, Conservancy has
 the right values and the right level of involvement in projects to help
 Arquillian flourish.
 
@@ -219,7 +219,7 @@ is it displayed and what is its license?
 
 Yes. The project logo (“Ike”) was created by Cheyenne Weaver of Red Hat in March
 2010 using a http://in.relation.to/Bloggers/HelpUsSelectAnArquillianLogo[public
-design process]. The license of this logo is unclear. The logo is displayed
+design process]. The license of this lNovogo is unclear. The logo is displayed
 prominently on the Arquillian project http://arquillian.org[home page] and
 http://arquillian.org/invasion/spread[logo page].
 
