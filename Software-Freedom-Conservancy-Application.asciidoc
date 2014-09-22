@@ -8,7 +8,7 @@ Why does your project want to join Conservancy? Specifically, what benefits do
 you expect to take advantage of immediately and within a few years?
 
 By seeking membership, our goal is to secure the project's longevity and protect
-and preserve its FOSS values and status by allowing Conservancy to administer its
+both its FOSS status and values by allowing Conservancy to administer the
 non-technical infrastructure (holding assets, legal protection, fiscal oversight,
 etc), thus freeing up developers to focus on innovation, community growth and
 documentation.
