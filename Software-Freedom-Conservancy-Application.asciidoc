@@ -3,17 +3,17 @@ Aslak Knutsen <aslak@4fs.no>; Dan Allen <dan.j.allen@gmail.com>
 v1.0, 2014-09-22
 ifdef::env-github[:showtitle!:]
 
-[quote.question]
+[.question]
+""
 Why does your project want to join Conservancy? Specifically, what benefits do
 you expect to take advantage of immediately and within a few years?
+""
 
 By seeking membership, our goal is to secure the project's longevity and protect
 both its FOSS status and values by allowing Conservancy to administer the
 non-technical infrastructure (holding assets, legal protection, fiscal oversight,
 etc), thus freeing up developers to focus on innovation, community growth and
 documentation.
-
-// perhaps mention goal to establish at least _some_ governance guidelines?
 
 Arquillian supports a wide variety of platforms for testing. We've heard from
 many companies and individuals that making Arquillian vendor-neutral will allow
@@ -27,11 +27,13 @@ member. Arquillian has a vast ecosystem of integrations that have outgrowth a
 handful of talks at a conference. With an entire event focused on Arquillian (or
 enterprise testing), these integrations have an opportunity to be recognized.
 
-[quote.question]
+[.question]
+""
 Conservancy does encourage projects to apply to multiple non-profit homes to
 find the best fit. Does your project have an application pending with any other
 non-profit homes? What do you see as the pros and cons of the various
 organizations you've applied to?
+""
 
 No, Arquillian has no other applications pending.
 
@@ -54,8 +56,10 @@ Every time we discuss it, we always come to the same conclusion, Conservancy has
 the right values and the right level of involvement in projects to help
 Arquillian flourish.
 
-[quote.question]
+[.question]
+""
 Please give a detailed description of the project.
+""
 
 http://arquillian.org[Arquillian] is a testing platform for Java and the JVM,
 licensed under the Apache-2.0 License. Arquillian unifies the vast ecosystem of
@@ -93,23 +97,29 @@ acknowledged during
 http://arquillian.org/blog/2013/11/18/jakub-netflix-cloud-prize-aws-reinvent[a
 keynote at AWS re:Invent] as a core component of all their OSS cloud projects.
 
-[quote.question]
+[.question]
+""
 What FLOSS License(s) does your project use? Please include the primary license,
 and list other licenses for code that is included. Please be sure to include
 information on documentation licensing as well as software licensing.
+""
 
 The source code of the project, including all modules, is available under the
 Apache-2.0 license. The website and documentation is under the CC BY 3.0
 license.
 
-[quote.question]
+[.question]
+""
 Please give us your roadmap and plans for future development of the project,
 including both code and community plans.
+""
 
 https://github.com/arquillian/arquillian-organization/wiki/Arquillian-Universe-Roadmap
 
-[quote.question]
-Please give us the main link to the projects primary website.
+[.question]
+""
+Please give us the main link to the project's primary website.
+""
 
 Main project::
   * http://arquillian.org
@@ -117,8 +127,10 @@ Main project::
 Sister project::
   * https://github.com/shrinkwrap
 
-[quote.question]
+[.question]
+""
 Please give us a URL to a code repository we can clone and/or checkout.
+""
 
 Arquillian projects are stored in Git and hosted on GitHub.
 
@@ -131,17 +143,21 @@ Core repository::
 Website repository::
   * https://github.com/arquillian/arquillian.github.com
 
-[quote.question]
+[.question]
+""
 Have you ever had funds held by the project, or by any individual on behalf of
 the project? How and for what did you spend those funds? Are there funds
 remaining? If so, who is holding them now?
+""
 
 No.
 
-[quote.question]
+[.question]
+""
 Do you have any ongoing fundraising programs for your project? How do they
 operate, and how much funding is brought in through these mechanisms currently?
 Where do you expect most of your donor base to be geographically?
+""
 
 No.
 
@@ -160,10 +176,12 @@ List of candidate supporters:
 * Gradleware
 * Netflix
 
-[quote.question]
+[.question]
+""
 Going forward, once inside Conservancy, how do you expect to spend funds that
 you raise? What types of activity do you want to ask Conservancy to take on your
 behalf? Where geographically do you want those activities to take place?
+""
 
 We anticipate the distribution of funds to fall into three categories:
 
@@ -189,9 +207,11 @@ runs on the project's behalf, such as the discussion list, forums, issue tracker
 and wiki. We'd also like to update the project site and may require design
 resources that Red Hat previously provided.
 
-[quote.question]
+[.question]
+""
 Is your project able and willing to participate in fundraising campaigns with
 Conservancy on an annual or perhaps more frequent basis?
+""
 
 We'd be willing, but may only be able to commit on an annual basis until it's
 clear how much time pressure is lifted by joining Conservancy and how it impacts
@@ -199,23 +219,29 @@ participation (hopefully positively). Under Red Hat, it's been unclear what our
 resource capacity is and the willingness of the community to help with such
 responsibilities.
 
-[quote.question]
+[.question]
+""
 Does your project owe funds to anyone?
+""
 
 No.
 
-[quote.question]
-Who currently holds your projects' trademarks, if any? When was your projects'
+[.question]
+""
+Who currently holds your project's trademarks, if any? When was your projects'
 name first used, and who used it?
+""
 
 Red Hat. The name was first used when the source repository and issue tracker
 were setup between Aug and Sep 2009. Project members from Red Hat first used the
 project name around Sep 2009. It was first presented publically in Nov 2009
 during a short session at Devoxx.
 
-[quote.question]
+[.question]
+""
 Does you project have a logo? If so, who drew it, when did they draw it, where
-is it displayed and what is its license? 
+is it displayed and what is its license?
+""
 
 Yes. The project logo (“Ike”) was created by Cheyenne Weaver of Red Hat in March
 2010 using a http://in.relation.to/Bloggers/HelpUsSelectAnArquillianLogo[public
@@ -223,42 +249,50 @@ design process]. The license of this lNovogo is unclear. The logo is displayed
 prominently on the Arquillian project http://arquillian.org[home page] and
 http://arquillian.org/invasion/spread[logo page].
 
-Additional artwork for the project was done by Sarah White (from 2011 - 2013).
-This includes the design of the project website, the Drone logo, Ike's body and
-diagrams that frequently appear in presentation slides. This artwork is
-available in the
+Additional artwork for the project was done by Sarah White, and independent
+contributor, from 2011 - 2013. This includes the design of the project website,
+the Drone logo, Ike's body and diagrams that frequently appear in presentation slides.
+This artwork is available in the
 https://github.com/arquillian/arquillian-artwork[arquillian-artwork] repository,
 owned by the project and is released by under the CC BY 3.0 license.
 
 Red Hat has indicated its willingness to transfer ownership of the project,
 including the artwork and name, to the Software Freedom Conservancy.
 
-[quote.question]
+[.question]
+""
 Are you aware of anyone in your project, individual or company, holding a patent
 in any jurisdiction that are in any way related to your project?
+""
 
 No.
 
-[quote.question]
+[.question]
+""
 Has your project ever had legal trouble, been involved in legal proceedings or
 received a letter accusing your project of patent, copyright, trademark or other
 types of infringement?
+""
 
 No.
 
-[quote.question]
+[.question]
+""
 Please give a brief history of the project, focusing on how the community
 developed and the general health of the community. Be sure to include
 information on any forks or other disputes that have occurred in the community.
+""
 
 * http://arquillian.org/invasion/origins
 
 There are no known forks or disputes in the Arquillian community (and we pride
 ourselves on that fact).
 
-[quote.question]
+[.question]
+""
 Please explain how your project is governed. Who makes the decisions in the
 project? How do you resolve disputes, particularly about non-code issues?
+""
 
 The project governance is not well defined at the moment. The project as a whole
 is overseen by Aslak Knutsen. Each of the modules/components has as designated
@@ -269,28 +303,34 @@ a legal or security issue arises, the project relies on assistance from the Red
 Hat legal or security team, respectively. In the 5 years since the start of the
 project, there has been no major dispute to our knowledge.
 
-[quote.question]
+[.question]
+""
 Does your project currently offer, or wish to offer any consulting or training
 services (such as deployment, administration or other such services of the
 software for users) to your user base? If so, how do you structure (or seek to
 structure) this work?
+""
 
 No. We want to focus on development and community growth exclusively. We
 encourage supporters of the project to offer these services for their own
 customers and clients.
 
-[quote.question]
+[.question]
+""
 Is anyone in the project currently offering a Software as a Service system based
 on project? If so, how is that offering governed, coordinated and is the
 software that runs the service made fully available to your users?
+""
 
 No.
 
-[quote.question]
+[.question]
+""
 If your project runs on Linux-based systems, please list all the distributions
 that include your project, and what "repository area" the package appears in. If
 you aren't packaged for any major distributions, please tell us why you believe
 your project hasn't been packaged yet.
+""
 
 Arquillian core is packaged for Fedora / RHEL / CentOS as a dependency of the
 Wildfly package.
@@ -306,13 +346,15 @@ Arquillian's primary distribution channel is Maven Central.
 
 * http://search.maven.org/#search%7Cga%7C1%7Carquillian
 
-[quote.question]
+[.question]
+""
 Does your project have any existing for-profit or non-profit affiliations,
 funding relationships, or other agreements between the project and/or key
 leaders of your project and other organizations? Has the project had such
 affiliations in the past? Please list of all of them in detail and explain their
 nature. Even tangential affiliations and relationships, or potential
 affiliations that you plan to create should be included.
+""
 
 Development of Arquillian has been sponsored by Red Hat since the formation of
 the project in Sep 2009
@@ -333,10 +375,12 @@ team members.
 Red Hat has indicated its willingness to transfer ownership of the project to
 the Software Freedom Conservancy.
 
-[quote.question]
+[.question]
+""
 Approximately how many users does your project have, and what items lead you to
 believe your userbase is of a particular size (e.g., post counts to your user
 mailing list)?
+""
 
 The project has received contributions from over 200 developers
 (http://arquillian.org/community/contributors) across dozens of companies and
@@ -344,11 +388,17 @@ organizations.
 
 The core module had 175,000 downloads last year, with monthly growth.
 
-[quote.question]
+There are ~ 2,000 discussions in the forums combined.
+
+According to https://www.openhub.net/p/arquillian, the Arquillian project has high activity.
+
+[.question]
+""
 Please list the names, email addresses, and affiliations (e.g., employer) of key
 developers and major contributors. Include both current and past contributors
 and developers. Please include date ranges of when those developers/contributors
 were active.
+""
 
 * Aslak Knutsen <aslak@4fs.no>, Red Hat Inc., Active: Sep 2009 - present
 * Dan Allen <dan.j.allen@gmail.com>, Red Hat Inc., Active: Sep 2009 - Nov 2013; OpenDevise Inc., Active: Nov 2013 - present
@@ -371,9 +421,11 @@ Contributor reports::
 * http://www.ohloh.net/p/arquillian/contributors/summary
 * http://arquillian.org/community/contributors (sorted by # of contributions)
 
-[quote.question]
+[.question]
+""
 Please include any other pertinent information not given above that you feel we
 should review with your application.
+""
 
 As the leadership of the Arquillian project, we passionately believe in the
 principles of Open Source Software. We want to ensure these values are protected
