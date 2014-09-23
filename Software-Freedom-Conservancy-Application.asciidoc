@@ -296,7 +296,7 @@ project? How do you resolve disputes, particularly about non-code issues?
 
 The project governance is not well defined at the moment. The project as a whole
 is overseen by Aslak Knutsen. Each of the modules/components has as designated
-project lead (see http://arquillian.org/modules[]).
+project lead ( http://arquillian.org/modules ).
 
 Disputes are resolved primary through public discussion on the forums or IRC. If
 a legal or security issue arises, the project relies on assistance from the Red
@@ -358,7 +358,7 @@ affiliations that you plan to create should be included.
 
 Development of Arquillian has been sponsored by Red Hat since the formation of
 the project in Sep 2009
-(https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b).
+( https://github.com/arquillian/arquillian-core/commit/b76366ee1c7b3442cf797651f9edddf8a5e8f22b ).
 
 * The CDI specification, one of the components of Java EE, uses Arquillian for its TCK
 * The BeanValidation specification, one of the components of Java EE, uses Arquillian for its TCK
@@ -383,7 +383,7 @@ mailing list)?
 ""
 
 The project has received contributions from over 200 developers
-(http://arquillian.org/community/contributors) across dozens of companies and
+( http://arquillian.org/community/contributors ) across dozens of companies and
 organizations.
 
 The core module had 175,000 downloads last year, with monthly growth.
