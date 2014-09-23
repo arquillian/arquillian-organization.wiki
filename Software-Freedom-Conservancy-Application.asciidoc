@@ -234,7 +234,7 @@ name first used, and who used it?
 
 Red Hat. The name was first used when the source repository and issue tracker
 were setup between Aug and Sep 2009. Project members from Red Hat first used the
-project name around Sep 2009. It was first presented publically in Nov 2009
+project name around Sep 2009. It was first presented publicly in Nov 2009
 during a short session at Devoxx.
 
 [.question]
