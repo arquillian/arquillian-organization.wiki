@@ -1,6 +1,6 @@
 = Software Freedom Conservancy Application: Arquillian
 Aslak Knutsen <aslak@4fs.no>; Dan Allen <dan.j.allen@gmail.com>
-2014-09-21
+v1.0, 2014-09-22
 ifdef::env-github[:showtitle!:]
 
 [quote.question]
