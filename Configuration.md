@@ -1,3 +1,3 @@
 * Override attributes by using arq.extension......
-* System properties/environment variables with default values in values of arq.xml (${myprop:value})
+* System properties/environment variables with default values in values of arq.xml (${myprop:value}) https://github.com/arquillian/arquillian-core/blob/89cb712431a62234151a0762747007c05bd91849/config/impl-base/src/main/java/org/jboss/arquillian/config/impl/extension/StringPropertyReplacer.java
 * Define cluster of tomcats
