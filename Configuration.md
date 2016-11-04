@@ -1,2 +1,3 @@
 * Override attributes by using arq.extension......
 * System properties/environment variables with default values in values of arq.xml (${myprop:value})
+* Define cluster of tomcats
